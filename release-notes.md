@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.37.204
+
+_2026-11-29_
+
+**Bug Fix**
+
+- KML and LAS import dialogs show any file name safely as plain text
+
 ## Release v1.1.37.203
 
 _2026-11-29_
