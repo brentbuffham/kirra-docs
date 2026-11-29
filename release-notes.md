@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.38
+
+_2026-11-29_
+
+**Bug Fix**
+
+- Portable release
+
 ## Release v1.1.37.204
 
 _2026-11-29_
