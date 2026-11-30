@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.2
+
+_2026-11-30_
+
+**Bug Fix**
+
+- Buttons along the bottom of docked panels work again
+
+## Release v1.1.39.1
+
+_2026-11-30_
+
+**Bug Fix**
+
+- Popped-out Hole Section panel now moves to the next hole
+
 ## Release v1.1.39
 
 _2026-11-30_
