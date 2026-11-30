@@ -2,6 +2,37 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39
+
+_2026-11-30_
+
+**Feature**
+
+- Ask Kirra charge sentences are on for everyone by default
+
+## Release v1.1.38.2
+
+_2026-11-30_
+
+**Feature**
+
+- Hole Section bullseye shows the drilled track against the hole
+- Toe miss reported left or right and long or short of the hole
+- Hole Section report restyled with sharp drawings, two pages per hole
+- Built-in reports print in Roboto with Anton titles
+
+**Bug Fix**
+
+- Hole Section labels no longer cut off or sitting on chart edges
+
+## Release v1.1.38.1
+
+_2026-11-30_
+
+**Feature**
+
+- Import Renishaw Boretrak DM4 survey files as hole tracks
+
 ## Release v1.1.38
 
 _2026-11-29_
