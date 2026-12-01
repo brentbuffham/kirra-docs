@@ -2,6 +2,60 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.15
+
+_2026-12-01_
+
+**Bug Fix**
+
+- Test: KAP round-trips every KAD entity type and an image
+
+## Release v1.1.39.14
+
+_2026-12-01_
+
+**Bug Fix**
+
+- Cancelling a project import no longer stops later work from saving
+
+## Release v1.1.39.13
+
+_2026-12-01_
+
+**Bug Fix**
+
+- Fragments now calls its size limit the resolution floor
+
+## Release v1.1.39.12
+
+_2026-12-01_
+
+**Bug Fix**
+
+- 3D mesh from polylines alone no longer fails with too few points
+
+## Release v1.1.39.11
+
+_2026-12-01_
+
+**Feature**
+
+- Apply to Selected warns when the charging sentence was not read
+
+**Bug Fix**
+
+- A primer placed a percentage from the toe now sits above the toe
+- Charging sentences read "with a primer", "1 primer" and misspelt primer
+- A detonator and booster named together make one primer
+
+## Release v1.1.39.10
+
+_2026-12-01_
+
+**Bug Fix**
+
+- Transform stays open after Apply when docked or popped out
+
 ## Release v1.1.39.9
 
 _2026-12-01_
