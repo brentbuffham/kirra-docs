@@ -2,6 +2,62 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.9
+
+_2026-12-01_
+
+**Feature**
+
+- Charge Check, trunk, cloud, harness and insert-hole panels dock and pop out
+
+## Release v1.1.39.8
+
+_2026-12-01_
+
+**Bug Fix**
+
+- Dialogs opened from a popped-out panel now open in that window
+
+## Release v1.1.39.7
+
+_2026-12-01_
+
+**Feature**
+
+- Product Manager can be docked or popped out beside the canvas
+
+## Release v1.1.39.6
+
+_2026-12-01_
+
+**Bug Fix**
+
+- Colour fields in popped-out panels open their picker beside the field
+
+## Release v1.1.39.5
+
+_2026-11-30_
+
+**Bug Fix**
+
+- Popped-out panels switch between light and dark with the app
+
+## Release v1.1.39.4
+
+_2026-11-30_
+
+**Bug Fix**
+
+- Data Explorer pop-out rescue path restored
+
+## Release v1.1.39.3
+
+_2026-11-30_
+
+**Bug Fix**
+
+- Popped-out panels keep working: fields, readouts and buttons respond again
+
 ## Release v1.1.39.2
 
 _2026-11-30_
