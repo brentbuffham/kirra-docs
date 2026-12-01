@@ -2,6 +2,21 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.17
+
+_2026-12-02_
+
+**Bug Fix**
+
+- Fragments Scanner and Floor factor sit beside Method at the top
+- Fragments report names the Scanner and Floor factor settings
+
+## Release v1.1.39.16
+
+_2026-12-02_
+
+History not available at the moment.
+
 ## Release v1.1.39.15
 
 _2026-12-01_
