@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.18
+
+_2026-12-02_
+
+**Bug Fix**
+
+- One las-laz-js copy: trimesh-build-js shares Kirra's 0.23.0
+
 ## Release v1.1.39.17
 
 _2026-12-02_
