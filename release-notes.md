@@ -2,6 +2,38 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.21
+
+_2026-12-03_
+
+**Bug Fix**
+
+- Adding a deck no longer warns that the toe formula was removed
+
+## Release v1.1.39.20
+
+_2026-12-02_
+
+**Feature**
+
+- Deck Builder product lists update live when products are added or edited
+
+## Release v1.1.39.19
+
+_2026-12-02_
+
+**Feature**
+
+- Decks without a scaling mode are now Variable; the toe deck fills
+
+**Bug Fix**
+
+- Deck Builder applies a typed deck depth exactly to every selected hole
+- Apply Changes no longer skips a value the shown hole already has
+- SPF import keeps stemming fixed and fills the charge to the toe
+- Edit Deck shows Scaling Mode near the top
+- Deck Builder deck details clear after an edit or removal
+
 ## Release v1.1.39.18
 
 _2026-12-02_
