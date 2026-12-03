@@ -2,6 +2,15 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.22
+
+_2026-12-03_
+
+**Feature**
+
+- Import Boretrak probe raw (.rhd, .dat) and JSON surveys
+- Telemetry import asks whether readings were taken down or up the hole
+
 ## Release v1.1.39.21
 
 _2026-12-03_
