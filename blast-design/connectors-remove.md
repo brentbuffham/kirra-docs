@@ -34,7 +34,8 @@ connector line itself."* The pick reaches about 10 pixels either side of a line.
 > its last tie, re-tie the hole, or the blast has an extra starting point. Removing a tie also
 > changes the times of every hole downstream of it.
 
-Hidden holes, hidden ties and connectors on a hidden trunk are never picked.
+Hidden holes, hidden ties and connectors on a hidden trunk are never picked. If you turn the
+**Ties** display off while the tool is on, nothing is picked until you turn it on again.
 
 ---
 

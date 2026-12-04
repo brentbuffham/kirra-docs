@@ -101,6 +101,11 @@ back on itself — skipped."*
 | [Connectors Remove](connectors-remove.md) on an inline connector | Removes the connector; the cord stays |
 | Data Explorer → right-click a trunk → **Convert to Hole Ties** | Turns the trunk into ordinary hole-to-hole ties |
 
+Trunks, branches and their connectors are ties: they are drawn only while the **Ties** display is
+on. With it off, nothing picks them: no select, no right-click menu, no snapping, and
+[Connectors Remove](connectors-remove.md) leaves them alone. Turn **Ties** on, or click the
+trunk's eye in the [Data Explorer](../working-in-kirra/data-explorer.md#trunks), to work on them.
+
 ---
 
 ## Related
