@@ -175,8 +175,18 @@ Right-click a row for its tools. The menu shows only the items that fit what you
 | **Convert to Hole Ties** | Replaces the trunk with hole-to-hole ties. It asks first, and cannot be converted back |
 
 Trunks and their branches are ties, so they show only while the **Ties** display is on. With
-**Ties** off, the **Trunks** folder and every network and trunk row have a grey eye. Clicking a
-trunk row's eye, or right-click **Show**, turns the **Ties** display on and shows those trunks.
+**Ties** off, the **Trunks** folder and every network and trunk row have a grey eye.
+
+| Eye | With **Ties** on | With **Ties** off |
+|---|---|---|
+| The **Trunks** folder | Turns the **Ties** display off. Each trunk keeps its own show / hide, so turning **Ties** on again brings back what was there | Turns the **Ties** display on and shows every trunk |
+| A network or a trunk | Hides or shows just those trunks; **Ties** stays on | Turns the **Ties** display on and shows those trunks |
+
+Right-click **Hide** and **Show** do the same:
+
+- On the **Trunks** folder, **Hide** turns the **Ties** display off and leaves each trunk's own show /
+  hide alone. **Show** with **Ties** off turns it on and shows every trunk.
+- On a network or a trunk, **Show** with **Ties** off turns **Ties** on and shows those trunks.
 
 ### On everything
 
