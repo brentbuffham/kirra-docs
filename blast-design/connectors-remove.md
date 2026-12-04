@@ -26,13 +26,32 @@ connector line itself."* The pick reaches about 10 pixels either side of a line.
 |---|---|
 | An **extra feed** on a hole (cord ties can feed a hole from several directions) | Only that feed goes |
 | A hole's **main tie**, with another feed still reaching the hole | The other feed becomes the main tie |
-| A hole's **main tie**, with nothing else feeding it | The hole is left tied to itself, delay 0 ms |
-| A **branch** to a trunk | The hole is taken off the trunk, and its tie goes with it |
+| A hole's **main tie**, with nothing else feeding it | The hole is left **not connected** — see below |
+| A **branch** to a trunk | The hole is taken off the trunk, and its tie goes with it. With nothing else feeding it, it is left **not connected** |
 | A **connector on a cord run** (since Kirra 1.1.39.28) | The connector goes; the cord stays |
 
-> **Warning:** A hole tied to itself is an **initiation point** — it fires at 0 ms. After removing
-> its last tie, re-tie the hole, or the blast has an extra starting point. Removing a tie also
-> changes the times of every hole downstream of it.
+> **Warning:** Removing a tie changes the times of every hole downstream of it.
+
+### Holes left not connected
+
+Since Kirra 1.1.39.32, a hole whose last tie or branch you remove is left **not connected**. It has
+no firing time (**NA**), and the status line says *"Hole … is now not connected."* Re-tie it with
+[Tie Connect](tie-connect.md), or put it back on a trunk.
+
+A not-connected hole shows a warning triangle: amber, with a black **!**, up and to the right of the
+collar. The triangle:
+
+- shows only while the **Ties** display is on;
+- shows only in a blast that has at least one tie, so a pattern not tied yet is not flagged;
+- grows and shrinks with the hole size;
+- shows in 2D and 3D, and prints.
+
+To list every not-connected hole, open the [Time Window](../analysis/time-window.md) and set
+**Chart Mode** to **Not Connected**.
+
+Removing a tie never makes a hole an **initiation point**. Before 1.1.39.32 it did: the hole was
+tied to itself and fired at 0 ms. A hole made an initiation point that way stays one until you
+remove it with [Self Connect Add IP](initiation-points.md).
 
 A hole on a cord also carries a tie along the cord's chain, under its branch. Connectors Remove
 never picks that tie, whether the trunk is shown or hidden. To take a hole off a cord, remove its
@@ -48,7 +67,8 @@ Hidden holes, hidden ties and connectors on a hidden trunk are never picked. If 
 | Symptom | Cause | Fix |
 |---|---|---|
 | *"No tie under the cursor — click on the connector line itself."* | The click missed the line | Zoom in, hover until the tie highlights, then click |
-| A hole now fires at 0 ms | Its only tie was removed, so it is self-tied | Re-tie it with [Tie Connect](tie-connect.md) |
+| A hole shows a warning triangle and no time | Its only tie or branch was removed, so it is not connected | Re-tie it with [Tie Connect](tie-connect.md) |
+| A hole fires at 0 ms after a tie was removed in an older version | Before 1.1.39.32, removing a hole's last tie made it an initiation point | Remove the initiation point with [Self Connect Add IP](initiation-points.md), then re-tie the hole |
 
 ---
 

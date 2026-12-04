@@ -36,7 +36,7 @@ Histogram of detonation events across time. Each bar is one Time Window bin.
 
 | Control | Purpose |
 |---------|---------|
-| **Chart Mode** | Choose how each event is weighted: **Surface Hole Count**, **Measured / Mass per Hole**, or **Deck Count / Mass per Deck** |
+| **Chart Mode** | Choose how each event is weighted: **Surface Hole Count**, **Measured / Mass per Hole**, or **Deck Count / Mass per Deck**. Or pick a timing check, such as **Not Connected** (below) |
 | **Time Window** slider | Bin width in milliseconds. Default shown above is **8 ms** |
 | **Time Offset** slider | Shifts the bins along the time axis. Default **0 ms** |
 | Rangeslider under the chart | Zoom into a specific period; pan/zoom icons on the right work too |
@@ -46,6 +46,17 @@ Histogram of detonation events across time. Each bar is one Time Window bin.
 - **Surface Hole Count** — number of holes whose cascade reaches that bin. The classic view.
 - **Measured / Mass per Hole** — weights each hole by its loaded charge, exposing where the explosive energy actually lands.
 - **Deck Count / Mass per Deck** — counts each primer separately. Multi-deck holes spread across the timeline by the downhole delay.
+
+### Not Connected
+
+Since Kirra 1.1.39.32, **Not Connected** draws one bar per hole that nothing feeds: no tie, no cord
+feed and no trunk. These are the holes that show a warning triangle on the plan. A blast with no ties
+at all is not checked.
+
+- The title reads *"n holes not connected"*, or *"Every hole is connected"*.
+- Click a bar to select that hole, then re-tie it with [Tie Connect](../blast-design/tie-connect.md).
+
+See [Connectors Remove](../blast-design/connectors-remove.md#holes-left-not-connected).
 
 ### How to read the peaks
 
