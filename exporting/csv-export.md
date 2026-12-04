@@ -26,8 +26,8 @@ The Export dialog is tabbed by file family — identical layout to the Import di
 | **Blasts** | 7 | Custom CSV, Charging CSV, CBLAST, Minestar AQM, DetNet ViewShot, DetNet DigiShot / ParVS3, Electronic Timing |
 | **Drawings / CAD** | 5 | Geometry CSV, DXF, Vulcan ARCH_D, Surpac, Micromine STR |
 | **Surfaces / Mesh** | 7 | GeoTIFF / Image, OBJ / GLTF, Point Cloud, LAS Point Cloud, Vulcan .00t Triangulation, Surpac Surface (STR + DTM), DXF Surface (3DFACE) |
-| **Geology** | 4 | Block Model — Datamine, Vulcan CSV, Vulcan BMF, Micromine |
-| **Miscellaneous** | 5 | Borehole Telemetry, Epiroc Surface Manager, Wenco NAV, KML / KMZ, ESRI Shapefile |
+| **Geology** | 5 | Block Model — Datamine, Vulcan CSV, Vulcan BMF, Micromine, Surpac |
+| **Miscellaneous** | 6 | Borehole Telemetry, Epiroc Surface Manager, Wenco NAV, KML / KMZ, ESRI Shapefile, GeoJSON |
 | **Legacy** | 1 | ShotPlan 3 |
 
 Some rows are listed so you can find them but are greyed out as *coming soon* — Borehole

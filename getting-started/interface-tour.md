@@ -94,10 +94,10 @@ The dialog is tabbed by file family. Each tab shows how many formats it holds, e
 |-----|---------|
 | **Kirra** | Kirra Application Project, Kirra App Template, Kirra App Drawing, Holes CSV / TXT (preset columns), Measured Data |
 | **Blasts** | Custom CSV, CBLAST, Orica ShotPlus, Davey BPD, DetNet ViewShot, DetNet DigiShot / ParVS3, Paradigm Terra |
-| **Drawings / CAD** | Geometry CSV, DXF, DWG (experimental), Vulcan ARCH_D, Vulcan Design Database, Surpac, Micromine STR, Deswik DUF, 12d Archive |
-| **Surfaces / Mesh** | GeoTIFF / Image, OBJ / GLTF, Point Cloud, LAS Point Cloud, Vulcan .00t Triangulation, Datamine Surface |
-| **Geology** | Block Model — Datamine, Block Model — Vulcan CSV, Block Model — Vulcan BMF, Block Model — Micromine |
-| **Miscellaneous** | Borehole Telemetry, Epiroc Surface Manager, Wenco NAV, KML / KMZ, ESRI Shapefile |
+| **Drawings / CAD** | Geometry CSV, DXF, DWG (experimental), Vulcan ARCH_D, Vulcan Design Database, Surpac, Micromine STR, Datamine Strings, Deswik DUF, 12d Archive |
+| **Surfaces / Mesh** | GeoTIFF / Image, ECW (ERDAS), OBJ / GLTF, Point Cloud, LAS Point Cloud, Vulcan .00t Triangulation, MineSight .msr, Datamine Surface |
+| **Geology** | Block Model — Datamine, Block Model — Vulcan CSV, Block Model — Vulcan BMF, Block Model — Micromine, Block Model — Surpac |
+| **Miscellaneous** | Borehole Telemetry, Epiroc Surface Manager, Wenco NAV, KML / KMZ, ESRI Shapefile, GeoJSON |
 | **Legacy** | Datavis DBS, ShotPlan 3 |
 
 ### Shared controls
@@ -145,7 +145,8 @@ The dialog is tabbed by file family. Each tab shows how many formats it holds, e
 | **Vulcan ARCH_D** | `.arch_d` | Maptek Vulcan design file (blast holes + drawings) |
 | **Vulcan Design Database** | `.dgd.isis` | Maptek Vulcan design database — pick layers; blasts import with their attributes (read only) |
 | **Surpac** | `.str` / `.dtm` | Maptek Surpac strings, DTM surfaces or holes. Pick **STR holes**, **STR** or **DTM & STR** from the row's drop-down |
-| **Micromine STR** | `.str` | Micromine Extended Data strings — polylines, rings, points |
+| **Micromine STR** | `.str` | Micromine strings, Extended Data or plain text — polylines, rings, points |
+| **Datamine Strings** | `.dm` | Datamine string file — polylines, rings, points (import only) |
 | **Deswik DUF** | `.duf` | Deswik design file — polylines and rings (import only) |
 | **12d Archive** | `.12da` / `.12daz` | 12d text interchange — TINs, trimeshes, strings, polylines |
 
@@ -156,10 +157,12 @@ The dialog is tabbed by file family. Each tab shows how many formats it holds, e
 | Format | Extensions | Notes |
 |--------|------------|-------|
 | **GeoTIFF / Image** | `.tif` / `.tiff` | Georeferenced raster imagery or elevation. Pick **GeoTIFF** or **Elev.GeoTIFF** from the row's drop-down |
+| **ECW (ERDAS)** | `.ecw` | ERDAS ECW orthophoto imagery — see [ECW Imagery](../importing/ecw-imagery.md) |
 | **OBJ / GLTF** | `.obj` / `.gltf` / `.glb` | 3D mesh — OBJ with MTL and textures, or GLTF / GLB |
 | **Point Cloud** | `.xyz` / `.csv` / `.pts` / `.ptx` | Plain-text point cloud |
 | **LAS Point Cloud** | `.las` / `.laz` | ASPRS LAS LiDAR point cloud |
 | **Vulcan .00t Triangulation** | `.00t` | Maptek Vulcan triangulated surface (single file) |
+| **MineSight .msr** | `.msr` | MineSight surface — see [MineSight .msr](../importing/surfaces-and-point-clouds.md#minesight-msr) |
 | **Datamine Surface** | `.dm` (pt + tr) | Datamine wireframe — select **both** the points and triangles `.dm` files |
 
 ### Geology tab
@@ -168,10 +171,11 @@ The dialog is tabbed by file family. Each tab shows how many formats it holds, e
 
 | Format | Extensions | Notes |
 |--------|------------|-------|
-| **Block Model — Datamine** | `.dm` | Datamine block model. Large files are streamed |
+| **Block Model — Datamine** | `.dm` / `.fbm` | Datamine block model. Large files are streamed |
 | **Block Model — Vulcan CSV** | `.csv` / `.txt` | Vulcan CSV block model. Large files are streamed |
 | **Block Model — Vulcan BMF** | `.bmf` | Vulcan `.bmf` block model (read only) |
 | **Block Model — Micromine** | `.dat` | Micromine block model, including rotated and sub-blocked models. Large files are streamed |
+| **Block Model — Surpac** | `.mdl` | Surpac block model, including rotated and sub-blocked models (read only). Large files are streamed |
 
 See [Importing Block Models](../block-models/importing-block-models.md).
 
@@ -186,6 +190,7 @@ See [Importing Block Models](../block-models/importing-block-models.md).
 | **Wenco NAV** | `.nav` | Wenco FMS NAV ASCII export |
 | **KML / KMZ** | `.kml` / `.kmz` | Google Earth placemarks / geometry |
 | **ESRI Shapefile** | `.shp` / `.zip` | GIS shapefile — select all its files together, or a `.zip` of them |
+| **GeoJSON** | `.geojson` / `.json` | GIS and web-map drawings, in project or WGS84 coordinates — see [GeoJSON](../importing/other-formats.md#geojson) |
 
 ### Legacy tab
 

@@ -13,13 +13,14 @@ both the 2D and 3D views.
 
 | Format | Extensions | Notes |
 |---|---|---|
-| **Block Model — Datamine** | `.dm` | Datamine block model. Large files are streamed. |
+| **Block Model — Datamine** | `.dm`, `.fbm` | Datamine block model. Large files are streamed. |
 | **Block Model — Vulcan CSV** | `.csv` / `.txt` | Vulcan CSV export, with its **Model Origin / Cell Sizes / Number of Cells** preamble. Large files are streamed. |
 | **Block Model — Vulcan BMF** | `.bmf` | Vulcan's native block model, regularised or sub-blocked. Read only. |
 | **Block Model — Micromine** | `.dat` | Micromine Extended Data block model, including rotated and sub-blocked models. Large files are streamed. |
+| **Block Model — Surpac** | `.mdl` | Surpac block model, with each block at its own size, including rotated models and sub-blocks split separately on each axis. Read only. Large files are streamed. |
 
 Sub-blocked models load with every sub-block at its own size. Rotated models (Vulcan
-bearing, Micromine rotation) draw their blocks turned to match.
+bearing, Micromine and Surpac rotation) draw their blocks turned to match.
 
 ---
 
@@ -34,8 +35,8 @@ bearing, Micromine rotation) draw their blocks turned to match.
 
 **By drag and drop**
 
-Drop the file onto the canvas. `.dm`, `.bmf` and `.dat` files are recognised by their
-content. A `.csv` or `.txt` file could hold blast holes, drawing geometry or a block
+Drop the file onto the canvas. `.dm`, `.bmf`, `.dat` and `.mdl` files are recognised by their
+content — a `.mdl` must carry Surpac's block-model banner, since other programs use `.mdl` too. A `.csv` or `.txt` file could hold blast holes, drawing geometry or a block
 model, so Kirra always asks:
 
 ![The Unrecognised file format dialog — click Block for a Vulcan block model CSV](../screenshots/UnrecognisedCSVBlockChoice.png)

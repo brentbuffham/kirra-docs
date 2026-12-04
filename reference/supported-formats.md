@@ -17,7 +17,7 @@ walkthroughs of individual formats, see the per-format pages under
 ## At a glance
 
 - **31 importers** and **39 exporters** in Kirra's file registry (CSV and DXF variants count separately)
-- **Plus formats with their own importers:** Kirra KAP / KAT projects, Vulcan `.00t` triangulations (read and write), Vulcan design databases, Datamine surfaces, block models (Datamine, Vulcan CSV, Vulcan BMF) and borehole telemetry
+- **Plus formats with their own importers:** Kirra KAP / KAT projects, Vulcan `.00t` triangulations (read and write), Vulcan design databases, Datamine surfaces and strings, block models (Datamine, Vulcan CSV, Vulcan BMF, Micromine, Surpac), GeoJSON and borehole telemetry (including Boretrak surveys)
 - **Read-only (import only) — vendor write withheld by policy:** Deswik DUF (`.duf`)
 - **Not supported:** Orica SPF export, DetNet `.vs3` binary
 
@@ -79,6 +79,7 @@ See: [DXF Import](../importing/dxf.md) ·
 | GeoTIFF export | `.tif` + `.prj` | — | Yes | Coloured image of each visible surface, as shown in Kirra. |
 | Elevation GeoTIFF export | `.tif` + `.prj` | — | Yes | Single-band elevation raster of each visible surface. |
 | KML / KMZ | `.kml`, `.kmz` | Yes | Yes | Google Earth — blast holes and geometry. |
+| GeoJSON | `.geojson`, `.json` | Yes | Yes | Drawings — points, lines, polygons, circles, text. Import projects longitude / latitude into your project; export in project coordinates or WGS84. See [GeoJSON](../importing/other-formats.md#geojson). |
 
 See: [GeoTIFF Export](../exporting/geotiff-export.md) ·
 [Other Import Formats](../importing/other-formats.md)
@@ -123,7 +124,8 @@ See: [3D Mesh Import](../importing/3d-mesh.md) ·
 | Surpac STR | `.str` | Yes | Yes | Strings — blast holes and KAD entities. |
 | Surpac DTM | `.dtm` | Yes | Yes | Digital Terrain Model — point cloud. |
 | Surpac Surface (DTM + STR) | `.dtm`, `.str` | Yes | Yes | Triangulated surface from a DTM + STR pair. Export writes one pair per visible surface. |
-| Micromine STR | `.str` | Yes | Yes | Micromine Extended Data strings — polylines, rings and points. Text is not exported. Not the same format as a Surpac `.str`. |
+| Micromine STR | `.str` | Yes | Yes | Micromine strings, Extended Data or plain text — polylines, rings and points. Text is not exported. Not the same format as a Surpac `.str`. |
+| Datamine strings | `.dm` | Yes | — | One Datamine string file — polylines, rings and points. Asks for the project units. See [Datamine Strings](../importing/cad-formats.md#datamine-strings). |
 | 12d Archive | `.12da`, `.12daz` | Yes | — | 12d Solutions text interchange — TINs, trimeshes, strings and polylines. |
 | Epiroc Surface Manager | `.geofence`, `.hazard`, `.sockets`, `.txt` | Yes | Yes | Y, X coordinate files. |
 | Epiroc IREDES XML | `.xml` | Yes | Yes | Drill plan exchange. |
@@ -169,6 +171,7 @@ See: [Electronic Timing Constructs](../blast-design/electronic-timing-constructs
 | Vulcan CSV block model | `.csv`, `.txt` | Yes | Yes | Vulcan CSV with its Model Origin preamble. Large files are streamed. Exported from the Load Block Model dialog — see below. |
 | Vulcan BMF block model | `.bmf` | Yes (read-only) | — | Vulcan native block model, regularised or sub-blocked. |
 | Micromine block model | `.dat` | Yes | — | Micromine Extended Data block model, including rotated and sub-blocked models. Large files are streamed. |
+| Surpac block model | `.mdl` | Yes (read-only) | — | Surpac octree block model, each block at its own size, including rotated and sub-blocked models. Large files are streamed. |
 
 Any loaded block model — whatever its source format — can be saved as a Vulcan CSV,
 either whole or limited to a section: use the **Export** button in the Load Block Model
@@ -192,6 +195,7 @@ too. Each is set by the file or in its dialog, whatever [units Kirra shows](../w
 | Vulcan Design Database | Metres, yards, feet | — | **Project units**, or **Load project .dg1** |
 | Micromine STR | Metres, international feet, US survey feet, yards | Same | **Micromine STR — Project units**, asked on import and export. See [Other CAD Formats](../importing/cad-formats.md#micromine-str) |
 | Datamine wireframe (`.dm` pair) | Metres, international feet, US survey feet, yards | — | **Datamine wireframe — Project units**. See [Surfaces and Point Clouds](../importing/surfaces-and-point-clouds.md#datamine-surface) |
+| Datamine strings (`.dm`) | Metres, international feet, US survey feet, yards | — | **Datamine strings — Project units**, shared with the wireframe choice. See [Datamine Strings](../importing/cad-formats.md#datamine-strings) |
 | ESRI `.prj` skewed mine grid | The `.prj`'s own unit | — | Read from the `.prj`. See [CRS Library](../analysis/crs-library.md#notes) |
 | Surpac STR holes | Metres, international feet, US survey feet, yards; diameter in inches for feet or yards | Same | **Project units** in the descriptor mapping and in **STR Holes — export field order**. See [Surpac STR / DTM](../importing/surpac-dtm-str.md#str-holes) |
 | Surpac STR drawings, Surpac surfaces | Metres, international feet, US survey feet, yards | Same | **Surpac STR — Project units** / **Surpac surface — Project units** |

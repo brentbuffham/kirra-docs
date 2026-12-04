@@ -236,6 +236,35 @@ foot (0.3048 m)** or **US survey foot (1200/3937 m)**. A shapefile states its un
 `.prj`. When it does, Kirra picks it for you; if you pick another, a note warns you and Kirra
 uses your pick. Feet are converted to metres as the shapes are read.
 
+### GeoJSON
+
+Reads GeoJSON drawings from a GIS or a web map, or from a Kirra
+[GeoJSON export](../exporting/other-formats.md#geojson). Choose **GeoJSON** on the
+**Miscellaneous** tab and pick a `.geojson` or `.json` file.
+
+| GeoJSON | Becomes |
+|---|---|
+| Point, MultiPoint | Points |
+| LineString, each part of a MultiLineString | A line |
+| Polygon, each part of a MultiPolygon | A closed polygon for each ring — the outline and each hole |
+| GeometryCollection | Each geometry in it, as above |
+
+- **Names.** Each drawing takes the feature's name. A name already in use gets a number
+  added (`_2`, `_3` …), so an import never replaces an existing drawing. The extra parts and
+  rings of one feature are numbered the same way.
+- **Colour and line width** come from the file's `stroke`, `marker-color` or `fill` and
+  `stroke-width` where it has them. A file Kirra wrote also brings back circles, text and
+  per-point colours.
+- **Elevation.** A position with a Z keeps it. Without one, the drawing goes at the drawing
+  elevation, or 0.
+- **Longitude / latitude.** If the file is in longitude and latitude, **GeoJSON Import —
+  Coordinate System** asks which projection your project uses, and the drawings are
+  projected into it. Otherwise the coordinates are used as they are.
+- Kirra then makes its usual check that the drawings land near your data, and puts them on
+  a new layer named after the file. The message at the end counts the drawings and any
+  features it skipped.
+
+Blast holes and surfaces are not read from GeoJSON.
 
 ---
 

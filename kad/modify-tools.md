@@ -21,7 +21,7 @@ the window.
 
 | Button | What it does | Other ways to use it | Guide |
 |---|---|---|---|
-| **Transform KAD** | Moves, rotates and scales drawings by exact amounts | **Escape** restores; live preview | [Transform KAD](transform.md) |
+| **Transform KAD** | Moves, rotates and scales drawings by exact amounts, or with a 3D widget | **Escape** restores; live preview; **Selection** axes; stays open after **Apply** | [Transform KAD](transform.md) |
 | **Reorder KAD Points** | Sets a drawing's start point and direction | **Right-click** clears; twice exits | [Reorder KAD Points](reorder-points.md) |
 | **Offset KAD** | Offsets lines and polygons in or out, with a slope | Stays on; **right-click** exits; up to 10 copies | [Offset KAD](offset.md) |
 | **Radii Holes/KADs** | Circles or stars around holes and points | Toe location; union; starburst | [Radii](radii.md) |

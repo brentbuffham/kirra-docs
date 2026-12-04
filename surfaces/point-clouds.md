@@ -558,7 +558,7 @@ first (see [Selecting points](#selecting-points)), then:
 | Tool | What it does |
 |------|--------------|
 | [**Move**](../kad/move.md) (Modify toolbar) | Press on a **selected** cloud point and drag. Every cloud's selection moves together, in plan; heights do not change. While you drag, the selection is drawn where it will land and the status line shows the shift. **Escape** cancels. On release the points move and stay selected |
-| [**Transform KAD**](../kad/transform.md) (Modify toolbar) | Moves, rotates and scales the selected points by exact amounts, about the centre of the selection. The dialog is titled, for example, **Transform: 1,240 point-cloud points** |
+| [**Transform KAD**](../kad/transform.md) (Modify toolbar) | Moves, rotates and scales the selected points by exact amounts, or with its 3D widget, about the centre of the selection. **Axes: Selection** works along the cloud's own length — use it to level a scan fitted along a presplit line. The dialog is titled, for example, **Transform: 1,240 point-cloud points** |
 | [**Mesh and Cloud Alignment**](mesh-cloud-alignment.md) (Surface toolbar) | Fits the move for you, from matching points, from the overlap with another scan, or from a scanner control file |
 
 Each move is one **Ctrl+Z** step for each cloud it changes. While you transform a selection, the

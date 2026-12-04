@@ -149,7 +149,16 @@ drawn in feet; Kirra converted it to metres."
 
 ## Micromine STR
 
-Reads Micromine Extended Data string files.
+Reads Micromine string files, in either form:
+
+- **Extended Data**, Micromine's own fixed-width data file.
+- **Plain text**: a title, a `VARIABLES` line and the field list, then one point per line —
+  for example a Micromine export from Vulcan. A `~` in the code column starts each string,
+  and the code is read as the Vulcan colour number. A value shown as `**` (too wide for its
+  field) is read as blank, and the import message counts them. This form has no closed
+  flag, so closed polygons arrive open.
+
+For the Extended Data form:
 
 - Points with the same string number that follow each other form one string.
 - A string that returns to its first point becomes a closed polygon.
@@ -166,7 +175,22 @@ The choice is remembered until Kirra is reloaded, and the
 If the file turns out to be a Surpac string file, Kirra says so — use the **Surpac** row
 instead.
 
-A Micromine `.str` dropped on the canvas is recognised automatically.
+A Micromine `.str` dropped on the canvas is recognised automatically, in either form.
+
+## Datamine Strings
+
+Reads a Datamine string file: one `.dm` holding strings (polylines, rings and points), not
+the points-and-triangles pair of a [Datamine surface](surfaces-and-point-clouds.md). Choose
+**Datamine Strings** on the **Drawings / CAD** tab and pick the file, or drop it on the
+canvas — Kirra reads the file's header to tell a string file from a surface or a block model.
+
+A Datamine `.dm` does not record its units, so **Datamine strings — Project units** asks:
+**Metres (m)**, **International foot (0.3048 m)**, **US survey foot (1200/3937 m)** or
+**International yard (0.9144 m)**. Feet and yards convert to metres. The choice is shared
+with Datamine surfaces, as one Datamine project.
+
+The strings arrive on a new layer named after the file. Datamine colours are not read.
+Import only: Kirra cannot write a Datamine string file.
 
 ---
 

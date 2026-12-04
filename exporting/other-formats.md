@@ -114,6 +114,28 @@ Export blast data to ESRI Shapefile format. Produces a ZIP archive containing `.
 
 ---
 
+## GeoJSON
+
+Exports your **visible** drawings — points, lines, polygons, circles and text — as one
+`.geojson` file, for a GIS or a web map. Blast holes and surfaces are not included.
+
+On the **Miscellaneous** tab of the Export dialog, click **Save** on the **GeoJSON** row.
+**Export GeoJSON** asks:
+
+| Setting | What it does |
+|---|---|
+| **Coordinates** | **Project coordinates (as stored)** writes your numbers as they are. **WGS84 longitude / latitude (web maps, GIS)** converts them for web maps; **GeoJSON Export — Coordinate System** then asks which projection your drawings are in |
+| **Filename** | Starts as `KAD_EXPORT_` and the date and time |
+
+![Export GeoJSON: Coordinates with Project coordinates (as stored) chosen and WGS84 longitude / latitude (web maps, GIS) below it, and a Filename starting KAD_EXPORT_](../screenshots/GeoJSONExportDialog.png)
+
+Elevations are written as they are, in both choices. Each drawing keeps its name, colour,
+line width and closed polygons, and circles and text keep their radius and words, so the
+file imports back into Kirra unchanged. A line with fewer than two points, or a polygon with
+fewer than three, is skipped, and the message at the end counts them.
+
+---
+
 ## Point Cloud (XYZ, TXT, CSV, PLY, PTS, PTX)
 
 Export the vertices of visible surfaces and the points of visible
