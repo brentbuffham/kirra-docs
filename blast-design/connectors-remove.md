@@ -34,6 +34,10 @@ connector line itself."* The pick reaches about 10 pixels either side of a line.
 > its last tie, re-tie the hole, or the blast has an extra starting point. Removing a tie also
 > changes the times of every hole downstream of it.
 
+A hole on a cord also carries a tie along the cord's chain, under its branch. Connectors Remove
+never picks that tie, whether the trunk is shown or hidden. To take a hole off a cord, remove its
+branch.
+
 Hidden holes, hidden ties and connectors on a hidden trunk are never picked. If you turn the
 **Ties** display off while the tool is on, nothing is picked until you turn it on again.
 

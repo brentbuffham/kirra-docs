@@ -106,6 +106,11 @@ on. With it off, nothing picks them: no select, no right-click menu, no snapping
 [Connectors Remove](connectors-remove.md) leaves them alone. Turn **Ties** on, or click the
 trunk's eye in the [Data Explorer](../working-in-kirra/data-explorer.md#trunks), to work on them.
 
+Under its branch, each hole on a cord also carries a zero-delay tie along the cord's chain. It is
+not drawn while the trunk exists. Hiding a trunk hides these ties too, on screen and in every print
+(since Kirra 1.1.39.30). If the trunk is deleted, they show as ordinary collar-to-collar ties, so no
+hole loses its connection.
+
 ---
 
 ## Related
