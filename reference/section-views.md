@@ -270,6 +270,14 @@ popped out into its own window.
   screen. The drawings print as sharp lines, not pictures.
 - **Export KADs** saves the burden paths as KAD drawings.
 
+![Page 1 of a Hole Section Report for hole 1 of CHK1: the title band with the date, Kirra version and page count; the section with burden labels down the hole on the left; the bullseye with the toe miss on the right, and the Details list under it](../screenshots/HoleSectionReportPage1.png)
+*Page 1 of the report for a surveyed hole. Its **Details** start with the **Minimum burden**,
+**Minimum 3D distance**, **Surface** and **Survey**, then the toe-miss rows from the
+[bullseye](#the-bullseye). Page 2 is the burden table.*
+
+The report opens in a preview first. **Save PDF** saves it; **Discard** closes it without
+saving.
+
 ---
 
 ## Deck Builder section
