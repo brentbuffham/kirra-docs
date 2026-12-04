@@ -10,10 +10,11 @@ rock size, can be drawn as KAD outlines, and can be exported as CSV or printed a
 Use it on a drone or ground scan of a muckpile, a face or a drawpoint to see how well the blast
 broke the rock, without sieving.
 
-![The Fragments dialog after a run on a drone scan of a muckpile: Run on a KAD polygon, the scan-density note, the default settings, the result line, the size curve and the size-range bars](../screenshots/FragmentsDialog.png)
+![The Fragments dialog after a run on a LiDAR scan of a muckpile: Run on Whole cloud, the scan-density note, Method Hybrid with Scanner LiDAR and Floor factor 1.5 beside it, the result line, the size curve and the size-range bars](../screenshots/FragmentsDialog.png)
 
-*The **Settings** tab after a run with the default settings, on the 46.3 million stored points of a drone
-scan inside a KAD polygon: 43,949 rocks, 33 % fines, P50 0.34 m, P80 0.62 m.*
+*The **Settings** tab after a **Hybrid** run on the whole of a LiDAR scan (64.5 million stored points),
+with **Scanner** set to **LiDAR** and **Min points** 25: 53,048 rocks, 8.4 % fines, P50 0.45 m, P80
+0.69 m. Rocks over about 0.19 m are measured one by one.*
 
 The dialog has three tabs: **Settings** (the run and the size curve), **Size curve** (the curve at
 full size with its P-values) and **Kuz-Ram** (a Kuz-Ram prediction from the blast, to compare with
