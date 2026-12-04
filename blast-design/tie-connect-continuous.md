@@ -58,7 +58,7 @@ cursor so you can see what the next run will take.
 | Holes in the next row were tied | **Connect Distance** is wider than the gap between rows | Lower it, or walk the run down the middle of the gap |
 | The chain has no firing times | Its first hole is not an initiation point | Click the head again, or use [Self Connect Add IP](initiation-points.md) |
 | A run went the wrong way | The chain head moved to the last hole reached | End the chain and start again from the hole you want |
-| A wrong tie | Ties are not undone with **Ctrl+Z** | Remove it with [Connectors Remove](connectors-remove.md) |
+| A wrong tie | Tied by mistake | Press **Ctrl+Z** to undo it, or remove it with [Connectors Remove](connectors-remove.md) |
 
 ---
 

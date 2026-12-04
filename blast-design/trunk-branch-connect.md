@@ -95,9 +95,10 @@ back on itself — skipped."*
 
 | Method | Result |
 |---|---|
-| Right-click a trunk | **Add Initiation**, **Remove Initiation**, **Add Node**, **Remove Node**, **Close Loop** / **Open Loop** (cord only), **Properties** and more |
+| Right-click a trunk | **Add Initiation**, **Remove Initiation**, **Add Node**, **Remove Node**, **Close Loop** / **Open Loop** (cord only), **Properties** and more. A cord runs through its holes: right-click on a hole opens the hole, so right-click the run between holes for the trunk menu |
 | [Tie Connect](tie-connect.md) on a trunk run | Re-attach a hole to the trunk, or place a cord connector inline |
 | [Connectors Remove](connectors-remove.md) on a branch | Takes that hole off the trunk |
+| [Connectors Remove](connectors-remove.md) on an inline connector | Removes the connector; the cord stays |
 | Data Explorer → right-click a trunk → **Convert to Hole Ties** | Turns the trunk into ordinary hole-to-hole ties |
 
 ---

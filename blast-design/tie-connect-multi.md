@@ -58,7 +58,7 @@ Every tie in the line takes the current **Delay Amount**, **Connector Color** an
 | A hole in the row was skipped | It sits further off the line than **Connect Distance**, or is hidden or locked | Raise **Connect Distance**, or tie it with [Tie Connect](tie-connect.md) |
 | A hole in the next row was tied too | **Connect Distance** is wider than the row offset | Lower **Connect Distance** below about half the burden |
 | No firing times | Nothing upstream is an initiation point | Click the first hole twice |
-| A wrong tie | Ties are not undone with **Ctrl+Z** | Remove it with [Connectors Remove](connectors-remove.md) |
+| A wrong tie | Tied by mistake | Press **Ctrl+Z** to undo it, or remove it with [Connectors Remove](connectors-remove.md) |
 
 ---
 

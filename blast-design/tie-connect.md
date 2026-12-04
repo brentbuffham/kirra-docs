@@ -62,7 +62,7 @@ Works in 2D and 3D.
 | The tie draws as a plain arrow | **UNDEF** is lit — no product | Pick a product chip before tying |
 | *"Trunk-to-trunk connection is not supported yet — start from a hole."* | The tie started from a trunk vertex and then a trunk was clicked | Start from a hole |
 | *"Trunk … has no holes on it yet."* | The trunk vertex clicked has no holes tied along it | Start from a hole |
-| A wrong tie | Ties are not undone with **Ctrl+Z** | Remove it with [Connectors Remove](connectors-remove.md) |
+| A wrong tie | Tied by mistake | Press **Ctrl+Z** to undo it, or remove it with [Connectors Remove](connectors-remove.md) |
 
 ---
 

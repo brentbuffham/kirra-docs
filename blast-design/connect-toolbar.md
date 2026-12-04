@@ -21,7 +21,7 @@ Button names are the tooltips shown when you hover.
 | **Tie Connect Multi** | Ties every hole along a line between two clicked holes | — | [Tie Connect Multi](tie-connect-multi.md) |
 | **Tie Connect Continuous** | A zig-zag run through holes or open ground | **Escape**, right-click or double-click ends a chain | [Tie Connect Continuous](tie-connect-continuous.md) |
 | **Trunk Branch Connect** | A trunk line with a branch to each hole in its swath | Right-click a trunk for its menu | [Trunk Branch Connect](trunk-branch-connect.md) |
-| **Connectors Remove** | Deletes the tie you click | **Delete** while hovering a tie | [Connectors Remove](connectors-remove.md) |
+| **Connectors Remove** | Deletes the tie, or the cord connector, you click | **Delete** while hovering a tie | [Connectors Remove](connectors-remove.md) |
 | **Self Connect Add IP** | Adds or removes an initiation point | Right-click a trunk → **Add Initiation** | [Initiation Points](initiation-points.md) |
 | **Connect Distance (m)**, **Connector Color**, **Delay Amount (ms)** | What new ties carry, and how wide the tie tools reach | — | [Connector Settings](connector-settings.md) |
 | Connector product chips | Pick the product new ties carry, or **UNDEF** for none | — | [Connector Settings](connector-settings.md#product-chips) |

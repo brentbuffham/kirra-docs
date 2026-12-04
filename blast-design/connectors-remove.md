@@ -1,7 +1,8 @@
 # Connectors Remove
 
-Deletes one tie at a time — a hole-to-hole tie, an extra cord feed, or a branch to a trunk. Use it
-to correct a tie-up without resetting the whole blast.
+Deletes one tie at a time — a hole-to-hole tie, an extra cord feed, a branch to a trunk, or a
+connector placed on a cord run (a **CC**: a DRC, MSC or bridging detonator). Use it to correct a
+tie-up without resetting the whole blast.
 
 ---
 
@@ -9,8 +10,9 @@ to correct a tie-up without resetting the whole blast.
 
 1. Click **Connectors Remove** on the **Connect** toolbar. Connector display is switched on.
 2. Hover over a tie. The tie a click would remove is highlighted, and the cursor changes to a
-   pointer.
-3. Click the tie line, or press **Delete** / **Backspace** to remove the highlighted tie.
+   pointer. A connector on a cord run gets a red ring round its symbol.
+3. Click the tie line or the connector, or press **Delete** / **Backspace** to remove the
+   highlighted tie. Each removal is one **Ctrl+Z** step.
 4. The tool stays on. Click the button again to finish.
 
 Click on the line itself — a click on empty ground reads *"No tie under the cursor — click on the
@@ -26,12 +28,13 @@ connector line itself."* The pick reaches about 10 pixels either side of a line.
 | A hole's **main tie**, with another feed still reaching the hole | The other feed becomes the main tie |
 | A hole's **main tie**, with nothing else feeding it | The hole is left tied to itself, delay 0 ms |
 | A **branch** to a trunk | The hole is taken off the trunk, and its tie goes with it |
+| A **connector on a cord run** (since Kirra 1.1.39.28) | The connector goes; the cord stays |
 
 > **Warning:** A hole tied to itself is an **initiation point** — it fires at 0 ms. After removing
 > its last tie, re-tie the hole, or the blast has an extra starting point. Removing a tie also
 > changes the times of every hole downstream of it.
 
-Hidden holes and hidden ties are never picked.
+Hidden holes, hidden ties and connectors on a hidden trunk are never picked.
 
 ---
 
@@ -41,7 +44,6 @@ Hidden holes and hidden ties are never picked.
 |---|---|---|
 | *"No tie under the cursor — click on the connector line itself."* | The click missed the line | Zoom in, hover until the tie highlights, then click |
 | A hole now fires at 0 ms | Its only tie was removed, so it is self-tied | Re-tie it with [Tie Connect](tie-connect.md) |
-| **Ctrl+Z** does not bring the tie back | Tie edits are not on the undo list | Re-tie it with [Tie Connect](tie-connect.md) |
 
 ---
 
