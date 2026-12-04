@@ -127,7 +127,10 @@ Slice thickness and step are remembered between sessions.
 
 - **Reverse** (beside the pick button) looks the other way along the section. This
   swaps which side is forward and which is behind.
-- **Rotation** tilts the slice away from vertical.
+- **Rotation** turns the plane, from −360° to 360°. On a **Two Points** or **Segment**
+  section it turns the plane about the line: **0** is vertical and **90** is flat, so it is a
+  tilt, not a bearing. See
+  [Section Views — Set the thickness and step through](section-views.md#set-the-thickness-and-step-through).
 - **Clip** chooses which categories the section applies to: Blasts, KAD, Surfaces,
   Images, Blocks and Clouds. A point the section hides is never snapped to.
 - **Reset** returns the settings to their defaults without closing the dialog.

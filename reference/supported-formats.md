@@ -44,7 +44,7 @@ walkthroughs of individual formats, see the per-format pages under
 | Charging CSV | `.csv` | — | Yes | Charging Summary, Charging Detail, Charging Primers or Charging Timing. |
 | Orica ShotPlus SPF | `.spf` | Yes | — | ZIP archive containing XML blast data. SPF export is not implemented. |
 | Paradigm Terra | `.blst` | Yes | — | Holes, monitors and annotations. |
-| Borehole Telemetry | `.csv`, `.txt` | Yes | — | Downhole survey (depth / heading / inclination) turned into hole paths. On the **Miscellaneous** tab. |
+| Borehole Telemetry | `.csv`, `.txt`, `.dm4`, `.rhd`, `.dat`, `.json` | Yes | — | Downhole survey (depth / heading / inclination) turned into hole paths. Reads survey CSVs and Boretrak `.dm4`, raw (`.rhd` / `.dat`) and JSON surveys. On the **Miscellaneous** tab. |
 
 See: [CSV Formats](../importing/csv-formats.md) ·
 [CSV Export](../exporting/csv-export.md)

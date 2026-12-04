@@ -118,12 +118,29 @@ A dropped `.kad` imports directly. A dropped `.txt` asks what it holds instead �
 ### Borehole Telemetry
 
 Turns a downhole survey — depth, heading and inclination down each hole — into the path the
-hole actually took. **Import Borehole Telemetry** asks:
+hole actually took. Kirra reads these survey files:
+
+| File | What it is |
+|---|---|
+| `.csv`, `.txt` | A survey table: one row per reading, with hole ID, depth, heading and angle columns |
+| `.dm4` | A Renishaw Boretrak survey file |
+| `.rhd`, `.dat` | A Boretrak probe's raw record. The probe saves the same record under both names |
+| `.json` | A Boretrak JSON survey |
+
+Choose **Borehole Telemetry** on the **Miscellaneous** tab and pick the file.
+
+![Import Borehole Telemetry for a Boretrak raw file: Blast / survey name CHK1, Readings taken Down from the collar, an empty Hole ID of P01 box, then the column, convention, collar, path, heading offset, colour and width settings](../screenshots/BoretrakTelemetryImport.png)
+*A Boretrak raw record (`.rhd`). **Readings taken** appears for every Boretrak file;
+**Hole ID of P01** only for a raw record.*
+
+**Import Borehole Telemetry** asks:
 
 | Setting | What it does |
 |---|---|
-| Blast / survey name | The name the paths are filed under |
-| Hole ID, Depth, Heading, Angle columns | Which columns hold the survey |
+| Blast / survey name | The name the paths are filed under. It starts as the file's name |
+| Readings taken | Boretrak files only. **Down from the collar** or **Up from the toe**: which way the probe travelled while recording. See [Boretrak: which way were the readings taken?](#boretrak-which-way-were-the-readings-taken) |
+| Hole ID of P01 | Boretrak raw records (`.rhd`, `.dat`) only. The raw record has no hole names, only P01, P02 … Type the ID of P01 and the rest follow on: type **252** and P02 becomes **253**. Leave it blank to keep P01, P02 … |
+| Hole ID, Depth, Heading, Angle columns | Which columns hold the survey. For a Boretrak file Kirra fills these in |
 | Angle convention | **Inclination (0° = vertical)** or **Dip (−90° = vertical)** |
 | Collar position from | **Blast holes, by Hole ID**, **KAD points, by Point ID**, or **Columns in this file** |
 | Path reconstruction | **Tangential (Boretrak)**, **Balanced tangential** or **Minimum curvature** |
@@ -135,8 +152,37 @@ with a sub-layer per blast. A report lists any holes whose collar could not be f
 paths can then be used to measure burden on the drilled hole in the
 [Hole Section View](../reference/section-views.md#hole-section-view).
 
-You can also drop the survey file onto the canvas: Kirra asks what it holds — choose
-**Telemetry**.
+You can also drop the survey file onto the canvas:
+
+- A `.dm4` opens **Import Borehole Telemetry** straight away.
+- A `.rhd`, `.dat` or `.json` that holds a Boretrak survey does the same. Kirra checks the
+  file's contents, so a `.dat` that is not a Boretrak survey still goes to the Micromine
+  import.
+- For a CSV, Kirra asks what the file holds — choose **Telemetry**.
+
+#### Boretrak: which way were the readings taken?
+
+A Boretrak probe takes a reading at a fixed interval, for example every 2 m. A hole is
+seldom a whole number of intervals long, so one interval is short. **Readings taken** says
+which way the probe went:
+
+- **Down from the collar**: the first reading is at the collar (0 m), then one every
+  interval down the hole. The short interval is the last one, at the toe.
+- **Up from the toe**: the first reading is at the toe, then up the hole. These are the
+  depths a `.dm4` file writes in its own depth column.
+
+Choose the one that matches how the hole was surveyed. The same readings land at different
+depths either way, so the wrong choice gives the wrong path. **Down from the collar** is
+the default, and Kirra remembers your choice on this computer.
+
+> **Surveys imported before Kirra 1.1.39.22.** Kirra used the depths written in the
+> `.dm4` file, which assume the readings were taken up from the toe. If the holes were
+> surveyed from the collar down, delete those paths and import the `.dm4` again with
+> **Down from the collar**.
+
+A Boretrak `.json` survey holds only whole intervals: it has no short interval. Its holes
+read up to one interval longer than the same survey's `.dm4` or raw record. Use the `.dm4`
+or the raw record when you have one.
 
 ### Epiroc Surface Manager
 

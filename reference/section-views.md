@@ -74,8 +74,22 @@ line again and look the other way along it.
   stays visible. Both default to **1**, a 2 m slice. They read the same for every plane:
   **Look Forward** is the way the **A** view key looks, so for **XY (Elevation)** it is
   downward. Their double-chevron buttons change them by one step and never go below 0.
-- **Rotation** tilts the slice away from vertical. Its double-chevron buttons turn it 1° at
-  a time.
+- **Rotation** turns the plane, from −360° to 360°. Its double-chevron buttons turn it 1° at
+  a time. What it turns depends on the **Plane**:
+
+  | Plane | Rotation |
+  |---|---|
+  | **Two Points**, **Segment** | Turns the plane about the line. **0** is vertical and **90** is flat |
+  | **XY (Elevation)** | Tilts the flat plane about the east–west axis |
+  | **YZ (East-West)**, **XZ (North-South)** | Swings the vertical plane round in plan |
+
+  > On a **Two Points** or **Segment** section, Rotation is a **tilt**, not a bearing. A
+  > Rotation of **340** leans the plane 20° off vertical, the same as **−20**. If a line
+  > section looks wrong, check Rotation first — **0** stands it upright.
+
+![The Section Plane dialog on a Two Points section with Rotation set to 340. In the overview on the right, the slab is one red block leaning with the plane, around the hole and the face](../screenshots/SectionPlaneSlabRotation.png)
+*A **Two Points** section with **Rotation** at **340**. The overview draws the slab as one
+red block that leans with the plane.*
 
 > When the dialog first opens on a **Two Points** or **Segment** section, the two **Slice**
 > boxes can read **+Offset** and **-Offset** instead of **Look Forward** and **See Behind**.
@@ -127,9 +141,9 @@ The view keys turn the camera only; the section does not move.
 
 The letters follow the language Kirra is set to.
 
-Below the keys, the **overview** shows the whole scene, uncut. The red outlines are where
-the section cuts through the data, and the blue dashed rectangle with its arrow is what the
-main 3D view is showing. Drag the overview to turn it, use the wheel to zoom, and click
+Below the keys, the **overview** shows the whole scene, uncut. The red block is the slice —
+the slab between **Look Forward** and **See Behind** — and it turns with **Rotation**. The
+blue dashed rectangle with its arrow is what the main 3D view is showing. Drag the overview to turn it, use the wheel to zoom, and click
 **R** or double-click to reset it. The overview never moves the main view.
 
 ### Finish
@@ -145,7 +159,8 @@ Full reference: [3D View — Section Plane](3d-tools.md#section-plane).
 
 The Hole Section View is a section through **one hole**, measured against a surface —
 usually the face. It shows the burden in front of the hole all the way down, and lets you
-edit the hole and see the effect before you commit it.
+edit the hole and see the effect before you commit it. With a surveyed path for the hole,
+its [bullseye](#the-bullseye) shows where the drilled hole went against the hole.
 
 ![Hole Section View measuring burden to the pre-blast face](../screenshots/HoleSectionViewBurden.png)
 *A front-row hole measured against the pre-blast surface with **Burden** on and **Min (m)** set to 5: red below the minimum, amber within the warning band, green beyond. The table on the right lists the burden at each depth.*
@@ -184,6 +199,45 @@ intervals down the hole. The panel on the right reports the **Minimum Burden** a
 | **Telemetry** | A KAD layer of surveyed hole paths. The path nearest this hole's collar is used. |
 | **Measure: Design** / **Measure: Telemetry** | Measure from the design hole, or from the surveyed path. A surveyed hole bends, and its burden is measured square to the bend. |
 
+### The bullseye
+
+The bullseye looks straight down the hole, with rings around the collar. It draws the
+hole's own track from collar to toe, and the surveyed track from the **Telemetry** layer
+to its last reading. A dashed red line joins the two toes: the **toe miss**. Depths are
+marked along the tracks every 10 m (30 ft in US Customary).
+
+![The Hole Section View showing Section + Bullseye: the section on the left with burden labels down the hole, the bullseye on the right with the surveyed track running off to one side and the caption Toe miss 0.32 m @ 254° from toe, and the Details list below it](../screenshots/HoleSectionBullseye.png)
+*Hole 1 of CHK1 with its surveyed path. The bullseye's caption and the **Details** list
+both report the toe miss.*
+
+To see it:
+
+1. Import the survey with [Borehole Telemetry](../importing/other-formats.md#borehole-telemetry).
+2. Open the Hole Section View on a surveyed hole.
+3. Choose the survey's layer in **Telemetry**.
+
+A hole with no path in that layer shows *No survey for this hole*.
+
+Two drop-downs in the top row set the view. Kirra remembers both.
+
+| Drop-down | Choices |
+|---|---|
+| Show | **Section**, **Section + Bullseye** or **Bullseye** |
+| Scale | **Scale: Auto** fits the rings to each hole. **± 0.5 m**, **± 1 m**, **± 2 m** or **± 5 m** fixes the outer ring, so every hole is drawn at the same scale (**± 2 ft** to **± 20 ft** in US Customary). A miss beyond the outer ring is marked *(off scale)* |
+
+The **Details** list under the bullseye:
+
+| Row | What it reports |
+|---|---|
+| **Toe miss (plan)** | The plan distance from the hole's toe to the surveyed toe, and its bearing from the hole's toe |
+| **Left / right of hole** | How far the surveyed toe sits to the left or right, looking along the hole's bearing |
+| **Long / short of toe** | How far the surveyed toe sits past (long) or before (short) the hole's toe, along the hole's bearing |
+| **Toe miss (3D)** | The straight-line distance between the two toes |
+| **Deviation** | The plan toe miss as a percentage of the surveyed length |
+| **Largest offset** | The furthest the surveyed track strays from the hole in plan, and the depth where it does |
+| **Surveyed length** | The length of the surveyed track, with the hole's length beside it |
+| **Stations** | The number of survey readings |
+
 ### Adjust the hole
 
 The left panel holds the hole: **Collar X**, **Collar Y**, **Collar Z RL (m)**, **Grade Z
@@ -205,11 +259,15 @@ Kirra will not apply a move that puts the collar on top of another hole.
 
 With a group selected, **Previous hole** and **Next hole** step through it, in the order
 chosen beside them: **Row / position**, **Numerical** or **Alphanumerical**. Apply or
-revert a hole's staged changes before moving on.
+revert a hole's staged changes before moving on. This works the same when the panel is
+popped out into its own window.
 
 ### Print and export
 
-- **Print** builds a PDF of the section.
+- **Print** builds a PDF report, two pages per hole. The first page holds the section, the
+  bullseye and the **Details**; the second holds the burden table, running onto more pages
+  if it needs them. With a group selected, every hole in it prints; otherwise the hole on
+  screen. The drawings print as sharp lines, not pictures.
 - **Export KADs** saves the burden paths as KAD drawings.
 
 ---

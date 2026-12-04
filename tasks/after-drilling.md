@@ -32,9 +32,12 @@ holes by blast name and hole ID, and skips rows with no matching hole.
 
 A downhole survey — depth, heading and inclination — shows where each hole actually went.
 **Import** → **Miscellaneous** tab → **Borehole Telemetry** turns it into one drawing line per
-hole — see [Borehole Telemetry](../importing/other-formats.md#borehole-telemetry). Check the
-burden on the drilled hole in the
-[Hole Section View](../reference/section-views.md#hole-section-view).
+hole — see [Borehole Telemetry](../importing/other-formats.md#borehole-telemetry). It reads
+survey CSVs and Boretrak `.dm4`, raw (`.rhd`, `.dat`) and `.json` files; for a Boretrak file,
+set **Readings taken** to the way the probe travelled. Then open the
+[Hole Section View](../reference/section-views.md#hole-section-view) to check the burden on
+the drilled hole, and its [bullseye](../reference/section-views.md#the-bullseye) to see how
+far each toe missed — left or right, long or short.
 
 ---
 

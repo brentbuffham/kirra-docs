@@ -181,7 +181,7 @@ See [Importing Block Models](../block-models/importing-block-models.md).
 
 | Format | Extensions | Notes |
 |--------|------------|-------|
-| **Borehole Telemetry** | `.csv` / `.txt` | Downhole survey (depth / heading / inclination) turned into hole paths |
+| **Borehole Telemetry** | `.csv` / `.txt` / `.dm4` / `.rhd` / `.dat` / `.json` | Downhole survey (depth / heading / inclination) turned into hole paths, including Boretrak surveys |
 | **Epiroc Surface Manager** | `.geofence` / `.hazard` / `.sockets` / `.xml` | Pick **IREDES Drill Plan**, **Geofence**, **Hazard** or **Socket** from the row's drop-down |
 | **Wenco NAV** | `.nav` | Wenco FMS NAV ASCII export |
 | **KML / KMZ** | `.kml` / `.kmz` | Google Earth placemarks / geometry |
