@@ -106,10 +106,15 @@ When a charge rule is applied to holes of different lengths, each deck's scaling
 
 | Mode | Behaviour | Use Case |
 |------|-----------|----------|
-| **Proportional** (default) | Deck length scales proportionally with hole length | General-purpose decks |
+| **Variable** (default) | A deck with a formula works it out again for each hole. A deck without one keeps its length, except the deck at the toe, which runs to the toe | Formula decks, and a charge that fills to the toe |
+| **Proportional** | Deck length scales proportionally with hole length | A deck that should stay the same share of the hole |
 | **Fixed Length** | Deck keeps its exact metre length regardless of hole length | Stemming stays at 3.5 m whether the hole is 8 m or 15 m |
 | **Fixed Mass** | Deck recalculates its length to maintain the same mass at the new hole diameter | Toe charge must always be exactly 50 kg |
-| **Variable** | Formula is re-evaluated using the current hole's properties | Automatic for formula-based decks |
+
+A deck given no scaling mode is **Variable** (since Kirra 1.1.39.19; before that it was
+Proportional). Saved designs keep the modes they were saved with. When a stretch of the hole has
+no other deck that can give, a Variable deck without a formula gives way before a Fixed Length or
+Fixed Mass deck is resized: a Fixed Mass toe charge under a default stemming keeps its kilograms.
 
 ---
 

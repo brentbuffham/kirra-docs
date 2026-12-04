@@ -69,7 +69,7 @@ The rest of the dialog works as it does for Delaunay 2.5D — see [Triangulate](
 | Field | With the 3D mesh method |
 |---|---|
 | **Blast Hole Points** | Adds one point per visible hole, as for 2.5D |
-| **KAD Breaklines** | **Include as constraints**: every visible KAD line is an open break line and every polygon a closed one, welded into the mesh. **Points only (no constraints)**: their vertices are loose points |
+| **KAD Breaklines** | **Include as constraints**: every visible KAD line is an open break line and every polygon a closed one, welded into the mesh. **Points only (no constraints)**: their vertices are loose points. If that leaves too few points to mesh (polylines alone, for example), Kirra meshes their vertices as points and says *"Break lines alone can't shape a 3D mesh, so their n vertices were meshed as points."* |
 | **Search Distance (XYZ duplicates)** | Also sets how close points must be to weld. With **Thin spacing** on, Kirra welds at the larger of this and a quarter of the thin spacing. With it off, the default 0.001 lets the mesher choose; a larger value is used as typed |
 | **Minimum Internal Angle**, **Max Edge Length** | Remove triangles after the build, as for 2.5D. They are measured in plan unless you tick **Consider Angle in 3D?** or **Consider 3D edge length?** |
 | **Boundary Clipping** | Removes triangles outside (or inside) a closed polygon, in plan |

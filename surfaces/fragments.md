@@ -47,7 +47,8 @@ The dialog can be docked or opened in a window of its own, with the buttons in i
       on the canvas. The line under the list says how many points it holds, for example *"Runs on
       14,581,170 points inside FRAGMENT-BOUNDS."*
     - **Whole cloud**: every point. This is slow on a big scan.
-2. **Choose a Method** (below). Leave the other settings at their defaults for the first run.
+2. **Choose a Method** (below), and set **Scanner** to how the cloud was made: **LiDAR** or
+   **Photogrammetry**. Leave the other settings at their defaults for the first run.
 3. Look at the scan-density banner above **Settings**. It says the point spacing and how coarse the
    scan is, for example *"Coarse: rocks under about 0.51 m are not measured; P-values under that are
    not sizes."*, and warns when the **Lower limit** is under that floor. Then click **Run fragments**. A progress dialog shows if the run takes more than a moment, with
@@ -80,6 +81,8 @@ Every field has a tooltip in the dialog. The defaults are the values in brackets
 | Field | What it does |
 |---|---|
 | **Min points** (50) | Rocks with fewer points are dropped. Smaller keeps smaller rocks on a sparse cloud. |
+| **Scanner** (LiDAR) | How the cloud was made. **LiDAR** measures the seams between rocks, so its resolution floor follows **Min points**. **Photogrammetry** smooths the seams, so its floor is 30 point spacings. Kirra does not detect it: choose it yourself. |
+| **Floor factor** (1.5) | LiDAR only. Rocks under this many times the smallest rock **Min points** allows are flagged as not measured. Raise it for a noisy or shadowed scan. |
 | **Max distance (m)** | Leave blank: Kirra uses about 4 times the point spacing. Larger gives smoother normals and rocks merge; smaller is noisier and rocks split. |
 
 Do not set **Max distance** below the point spacing. Kirra refuses such a value, because the facets
@@ -161,7 +164,7 @@ the P-value table and the colours.
 measured; P50 sits inside it here and shows in red.*
 
 The **Size curve** tab shows the measured curve and the fitted model on a log scale, with P50, P80
-and P90 marked with their sizes. Below the scan's smallest measured rock the chart is shaded **Not
+and P90 marked with their sizes. Below the scan's resolution floor the chart is shaded **Not
 measured**. On the **Settings** tab the size-range bars sit beside the curve with each bar's value on
 top. The **Fines** bar is hatched: fines are the area left over after the rocks are found, not rocks
 measured one by one.
@@ -169,11 +172,12 @@ measured one by one.
 In the P-value table, *fines* means under the **Lower limit**, *over* means above the **Upper limit**
 and a star (*) means extrapolated from the fitted curve. The table's note reads *"* extrapolated from
 the fit; fines = under the lower limit; over = over the upper limit."* A value in **red** is under the
-smallest rock the scan measures, so it is not a measured size.
+scan's resolution floor, so it is not a measured size.
 
-The density line under the settings says the point spacing and the smallest rock that can be measured,
-for example *"Point spacing 0.015 m; smallest rock measured about 0.45 m."* A coarser scan sees only
-bigger rocks. Click the **?** button (*"Reading the result"*) for the guide to fines, Max distance, Lower
+The density line under the settings says the point spacing and the resolution floor, for example
+*"Point spacing 0.015 m; resolution floor about 0.45 m (rocks above it are sized one by one)."* The
+floor depends on **Scanner**, **Min points** and **Floor factor**. A coarser scan sees only bigger
+rocks. The report lists the **Resolution floor**, the **Scanner** and the **Floor factor**. Click the **?** button (*"Reading the result"*) for the guide to fines, Max distance, Lower
 limit and scan density.
 
 ---

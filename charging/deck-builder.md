@@ -29,7 +29,7 @@ The Deck Builder dialog has three main panels:
 
 | Panel | Description |
 |-------|-------------|
-| **Product Palette** (left) | Displays all loaded products. Drag a product onto the Section View to add a deck. |
+| **Product Palette** (left) | Displays all loaded products. Drag a product onto the Section View to add a deck. A product you add or edit in the Product Manager, or import, shows here at once, and in the product lists of **Edit Deck** and the primer dialogs. |
 | **Section View** (centre) | Interactive 2D cross-section of the hole showing all decks from collar to toe. Click to select a deck; drag deck boundaries to resize. |
 | **Formula Builder** (right) | Drag-and-drop formula construction for setting deck lengths and primer positions. |
 
@@ -83,10 +83,15 @@ Each deck has a scaling mode that controls how it behaves when applied to holes 
 
 | Mode | Badge | Behaviour |
 |------|-------|-----------|
-| **Proportional** | (none) | Deck length scales proportionally with hole length (default) |
-| **Fixed Length** | **F** (blue) | Deck keeps its exact length regardless of hole depth |
-| **Fixed Mass** | **M** (orange) | Deck recalculates length to maintain the same explosive mass at different diameters |
-| **Variable** | **VR** (green) | Formula is re-evaluated for each hole (set automatically for formula-based decks) |
+| **Variable** | **VR** (green) | The default. A formula is re-evaluated for each hole. Without a formula the deck keeps its length, and the deck at the toe runs to the toe |
+| **Proportional** | **PR** (grey) | Deck length scales proportionally with hole length |
+| **Fixed Length** | **FL** (blue) | Deck keeps its exact length regardless of hole depth |
+| **Fixed Mass** | **FM** (orange) | Deck recalculates length to maintain the same explosive mass at different diameters |
+
+Set the mode in **Edit Deck**: **Scaling Mode** sits just under the product, with the choices
+**Variable — per-hole formula**, **Proportional — scales w/ hole**, **Fixed Length — exact** and
+**Fixed Mass — from density**. A deck given no mode is Variable (since Kirra 1.1.39.19); see
+[Scaling Modes](overview.md#scaling-modes).
 
 ---
 
@@ -558,6 +563,13 @@ Saved rules can be applied to any selection of holes and are included when you e
 
 Click **Apply to Selected** in the Deck Builder to write the charge design to the selected hole. **Apply Changes** applies only the edits you made in this session, leaving the rest of each target hole's charging intact.
 
+- A depth you typed in **Edit Deck**, for example a 2.7 m stemming, goes onto every selected
+  hole as the same metres, even holes that already have it. A boundary you only dragged keeps its
+  share of each hole.
+- If a sentence is still in the **Ask Kirra…** box but Kirra could not read it, **Deck Builder —
+  Apply to Selected** warns that no charge rule was made: the holes get the design shown in the
+  Section View, not what the sentence describes.
+
 ### To Multiple Holes
 
 1. Select the holes you want to charge
@@ -686,7 +698,7 @@ The Section View in the Deck Builder shows a live preview of the charge design, 
 - Colour-coded deck types
 - Deck lengths and masses
 - Product names
-- Scaling mode badges (F, M, VR)
+- Scaling mode badges (VR, PR, FL, FM)
 - Primer positions with depth labels
 
 As you change formulas or drag deck boundaries, the preview updates in real time.

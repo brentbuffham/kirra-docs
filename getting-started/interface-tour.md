@@ -308,6 +308,26 @@ Kirra uses **Dockview** for resizable, dockable, and pop-out panels.
 
 You can resize panels by dragging their edges, dock them in different positions, or pop them out into separate windows. Layout is persisted between sessions.
 
+### Docking and popping out a panel
+
+The panels you use again and again have two extra buttons in their title bar:
+
+| Button | What it does |
+|---|---|
+| **Dock to edge** (the pin) | Choose **Left**, **Right**, **Top** or **Bottom** to dock the panel beside the view. Click it again (**Undock**) to float the panel |
+| **Open in new window** | Moves the panel into a window of its own, for example on a second screen. A tab on the left edge of Kirra stands in for it; click the tab to bring that window forward. Click the button again, or close the window, to put the panel back |
+
+A popped-out panel works as it does in Kirra: its fields, buttons and colour pickers respond
+there, the dialogs it opens (such as **Add Product**) open in that window, and it follows the
+light or dark theme.
+
+Panels that dock and pop out include the Data Explorer, **Find / Select / Zoom**, **Edit Hole**,
+**Deck Builder**, **Product Manager**, **Charge Check**, **Insert Holes**, **Harness Wire
+Assignment**, **Trunk Properties**, **Network Properties**, **Electronic Timing**, **Pattern
+Templates**, **Hole Section View**, **Section Plane**, Transform, **Cloud Properties**,
+**Fragments**, Facets, **Surface Contours**, **Solid Slice**, **Voronoi Options**, **Time Window**,
+**Blast Animation** and **Print Settings**. Short one-off prompts do not.
+
 ---
 
 ## Data Explorer (TreeView)

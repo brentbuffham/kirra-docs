@@ -171,8 +171,8 @@ There are four ways to specify deck length:
 |------|------|-----------|
 | `FL` | Fixed Length | Deck keeps its exact metre length regardless of hole length |
 | `FM` | Fixed Mass | Deck recalculates length to maintain the same mass at different diameters |
-| `VR` | Variable | Formula is re-evaluated for each hole (auto-set for formula decks) |
-| `PR` | Proportional | Deck scales proportionally with hole length (default if no flag specified) |
+| `VR` | Variable | Formula is re-evaluated for each hole. Without a formula the deck keeps its length; the deck at the toe runs to the toe (default if no flag specified) |
+| `PR` | Proportional | Deck scales proportionally with hole length |
 
 ---
 

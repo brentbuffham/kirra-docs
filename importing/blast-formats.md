@@ -50,6 +50,11 @@ Reads a ShotPlus `.spf` design.
 - **Ties** come across with their delays and colours.
 - Burden and spacing are kept where the file has them.
 - **Products and charging** are built, with the tie types linked to their products.
+- Each deck keeps how ShotPlus loads it. The deck ShotPlus marks as taking up the rest of the
+  hole comes in **Variable**; every other deck is **Fixed Length**. Where the file marks none,
+  inert decks are Fixed Length and the charge at the toe is Variable and runs to the toe. See
+  [Scaling Modes](../charging/overview.md#scaling-modes).
+- Importing the same file again does not add a second copy of its surface delay products.
 
 After the import, **Review Imported Products** lists the products Kirra created and how it
 classified each one. **Set all Initiators to:** changes every initiator at once; click
