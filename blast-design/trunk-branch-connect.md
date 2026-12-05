@@ -17,9 +17,14 @@ The trunk is made of the connector product you have selected:
 | **DC** | Detonating cord — named `CORD_TRUNK_…` |
 | **CC** | Refused — a cord connector is spliced into a line, not laid as one |
 
-With a **CC** chip selected Kirra says *"A cord connector is spliced into a line, not laid as one.
-Lay the trunk with a cord product, then place the connector on it."* Lay the cord first, then place
-the connector with [Tie Connect](tie-connect.md).
+The **DC** chips are the cord products ticked **Use as surface line** in the
+[Product Manager](../charging/product-manager.md#cord-downline-surface-line-or-both).
+
+Click the canvas with a **CC** chip selected and a warning box, **Inline connector selected**,
+says: *"You have an inline connector selected (a DRC, MSC or cord connector). It cannot tie in
+holes with Trunk & Branch."* It tells you to place the connector with the Connect tool, on the
+point of the trunk where it goes, and to lay the trunk with a surface cord. Lay the cord first,
+then place the connector with [Tie Connect](tie-connect.md).
 
 Set **Connect Distance (m)** — the half-width of the swath. Default **2.0**. See
 [Connector Settings](connector-settings.md).
@@ -84,7 +89,8 @@ back on itself — skipped."*
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| The trunk refuses to start | A **CC** chip is selected | Pick a **DC** or **HW** chip, or **UNDEF** |
+| **Inline connector selected** opens when you click | A **CC** chip is selected | Pick a **DC** or **HW** chip, or **UNDEF** |
+| Your cord has no **DC** chip | Its **Use as surface line** box is off | Tick it, or duplicate the cord and tick it on the copy, in the [Product Manager](../charging/product-manager.md) |
 | The trunk grabbed a hole you did not aim at | The click landed on a collar | Click a little further from the hole |
 | The trunk has no firing times | Nothing upstream is an initiation point | Use [Self Connect Add IP](initiation-points.md) on the first hole, or on a cord run |
 | Holes in the next row were tied | **Connect Distance** is wider than the gap between rows | Lower it, or walk the trunk down the middle of the gap |

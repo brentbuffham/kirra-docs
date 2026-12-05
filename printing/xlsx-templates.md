@@ -28,6 +28,13 @@ The **Kirra Inbuilt** template is a built-in report format that requires no setu
 
 Choose Kirra Inbuilt when you want a quick, standard report without creating a custom template.
 
+In 3D, **Print Preview** shows one box, labelled **Kirra Inbuilt** with the paper size and
+orientation. It is the page's map zone, as large as the screen allows. What is inside the box is
+what prints.
+
+A visible textured surface on the **texture** gradient prints as its picture, as on screen. It
+prints on the Kirra Inbuilt plot and in a template's map cell, in raster and vector PDFs alike.
+
 #### Image DPI
 
 With **Kirra Inbuilt** selected, the dialog shows an **Image DPI** field in place of the template DPI controls. It sets the resolution of aerial images on the page.

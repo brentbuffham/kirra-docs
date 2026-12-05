@@ -24,6 +24,7 @@ repair tools, then — below the second — **Void Mesh**.
 | **Extrude KAD to Solid** | Pushes a closed polygon into a solid | Select the polygon first | [Extrude KAD to Solid](extrude-kad-to-solid.md) |
 | **Contour Surface** | Contour lines at a set interval | **Custom** start for bench RLs | [Contour Surface](contours.md) |
 | **Clip Surface** | Cuts a surface or solid with a polygon | **Batch** tab for many cutters | [Clip Surface](clip-surface.md) |
+| **Drape Image** | Lays a georeferenced image over a surface as a new textured surface | Right-click an image → **Drape…** | [Drape Image](drape-image.md) |
 | **Solid Horizon Slice** | Cuts a solid into horizontal bands | **By count** for equal bands | [Solid Horizon Slice](solid-horizon-slice.md) |
 
 ### Repair tools

@@ -550,9 +550,12 @@ group by **product**, count the extra cord feeds and every trunk run, and carry 
 | `cordLength(allow)` | …plus a waste allowance | `fx:cordLength("+10%")` | `1364.6` |
 | `harnessLength()` | Total surface-wire metres | `fx:harnessLength()` | `860.0` |
 | `harnessLength(allow)` | …plus a waste allowance | `fx:harnessLength("+10%")` | `946.0` |
+| `downlineCordQty(name)` | Metres of one cord product used as downlines (no name = all downline cord) | `fx:downlineCordQty("10g Detcord")` | `340.0` |
+| `downlineCordQty(name, allow)` | …plus an allowance | `fx:downlineCordQty("10g Detcord", "+5%")` | `357.0` |
+| `downlineCordList(sep)` | Downline cord by product | `fx:downlineCordList(", ")` | `10g Detcord: 340.0m` |
 
-**The waste allowance works on every length** — `cordLength`, `harnessLength` and
-`surfaceProductQty` all take the same two forms:
+**The waste allowance works on every length** — `cordLength`, `harnessLength`,
+`surfaceProductQty` and `downlineCordQty` all take the same two forms:
 
 | form | meaning | example |
 |---|---|---|
@@ -587,8 +590,17 @@ you, because reel length varies by supplier and by product.
 **Trunk runs include the closing leg.** A cord loop summed as drawn segments is short by
 exactly the leg that makes it a loop.
 
-**A hole that taps a trunk adds no surface cord.** That lead is a *downline* — a different
-product family, measured by the depth of its hole.
+**A hole that taps a trunk adds no surface cord.** That lead is a *downline*, counted by
+`downlineCordQty` and `downlineCordList` instead.
+
+**Downline cord** is counted from the design charge, on visible holes. Each hole gets one
+downline, from the collar to its deepest primer whose detonator is a cord ticked **Use as
+downline**, plus that cord's **Downline tail (m)**. Primers higher up the hole clip onto the same
+downline. One cord product ticked for both uses shows its downline metres here and its surface
+metres in `surfaceProductQty`.
+
+**Knots take a tail.** A cord trunk adds its cord's **Downline tail (m)** once for each knot
+where it ties onto another cord line. See [Product Manager](../charging/product-manager.md#cord-downline-surface-line-or-both).
 
 **Metres are raw geometry.** Tube is sold on a reel and rounded up to a whole one in practice;
 apply your own allowance.

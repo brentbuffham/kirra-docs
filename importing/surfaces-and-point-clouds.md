@@ -33,14 +33,40 @@ Imports a georeferenced `.tif` or `.tiff`. What you get depends on the file:
 
 Kirra decides from the file itself, whichever choice the row's drop-down shows.
 
-**Latitude / longitude files.** If the image is in latitude and longitude, Kirra asks for
-the coordinate system to convert it to, in **Coordinate System Conversion Required**:
-choose an **EPSG Code:** (filter with **Southern UTM**, **Northern UTM** or **Non-UTM**),
-or paste a **Custom Definition (Proj4 / WKT)**, and click **Transform**. Projected files
+### Coordinate system of the file
+
+Kirra reads the coordinate system written in the file. It imports without asking when that
+system is the one you last picked in this dialog (or last exported a GeoTIFF in), and the
+picture is no more than 100 km from your loaded data. Otherwise it asks, in **Coordinate System
+Conversion Required**, which shows the file's system and corners, for example *This GeoTIFF is
+in EPSG:3857. Its corners:*
+
+A file that names no coordinate system is asked about only when its corners look like latitude
+and longitude: *The GeoTIFF appears to use WGS84 (latitude/longitude) coordinates:* Other files
 import without asking.
 
-> A latitude / longitude image is converted by its corners, so it is stretched to fit
-> rather than warped. Over a mine site the difference is small.
+To convert it:
+
+1. Choose the **EPSG Code:** your Kirra data is in. Filter the list with **Southern UTM**,
+   **Northern UTM** or **Non-UTM**, or paste a **Custom Definition (Proj4 / WKT)** for a mine
+   grid
+2. Click **Transform**
+
+The picture is redrawn onto your coordinate system's grid, not just moved by its corners. The
+file on disk is not changed. Outside the original picture, an image is transparent and an
+elevation grid has no data. Click **Cancel** to leave the file out.
+
+**Picking the file's own system.** If you pick the system the file is already in while it is
+far from your data, Kirra keeps the dialog open and says, for example, *The file is already in
+EPSG:3857, so nothing would change and it would land about 13,000 km from your data. Pick the
+system your Kirra data is in.*
+
+| Message or symptom | Cause | Fix |
+|---|---|---|
+| *Please select an EPSG code or provide a custom Proj4 definition* | **Transform** was clicked with no system picked | Pick the system your Kirra data is in |
+| *The file is already in …, so nothing would change…* | You picked the file's own system | Pick the system your Kirra data is in, for example EPSG:32750 for UTM zone 50 South |
+| **GeoTIFF Import Error**: *Failed to parse GeoTIFF: Coordinate transformation cancelled by user* | You clicked **Cancel** in **Coordinate System Conversion Required** | Import again and pick a system, if you want the file |
+| The picture lands far from your data with no question asked | The file names no coordinate system and its numbers are not latitude / longitude | Use a file that records its coordinate system, or one already in your project's system |
 
 For a whole-world image, choose **4087 - WGS 84 / World Equidistant Cylindrical** under
 **Non-UTM** (see [ECW Imagery](ecw-imagery.md#import-an-ecw) for what it stretches). To see an
@@ -238,7 +264,8 @@ A shell with more triangles than the 3D limit gets the same **Large Surface** ch
 
 Every format on this page can also be dropped onto the canvas, except `.csv` and `.txt`
 (which ask what the file holds). Dropping never reprojects — use the Transform rows for
-that.
+that. A dropped GeoTIFF still checks its coordinate system, as in
+[Coordinate system of the file](#coordinate-system-of-the-file).
 
 ---
 

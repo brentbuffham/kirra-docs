@@ -176,19 +176,25 @@ fields).
 |----------|---------|
 | `25 kg of ANFO` | `fx:massLength(25, "ANFO")` |
 | `stemming 25% of the hole length` | `fx:holeLength * 0.25` |
-| `hole length minus 3.5` | `fx:holeLength - 3.5` |
 | `stem to SDoB 1.5 but never under 1.6 m` | `fx:Math.max(1.6, sdobStem(1.5, "ANFO"))` |
 | `mass of ANFO for SDoB 1.4` | `fx:sdobKg(1.4, "ANFO")` |
-| `put the primer at grade level` | `fx:holeLength - subdrillLength` |
-| `primer 0.3 m above grade` | `fx:(holeLength - subdrillLength) - 0.3` |
-| `primer at the toe` | `fx:holeLength - 0.3` |
-| `primer 0.3 m above deck 4` | `fx:deckBase[4] - 0.3` |
+| `put the primer at grade level` | `fx:holeLength - vertical(subdrillAmount)` |
+| `primer 0.3 m above grade` | `fx:holeLength - vertical(subdrillAmount + 0.3)` |
+| `primer at the toe` | `fx:holeLength - vertical(0.3)` |
+| `primer 0.5 m off the toe` | `fx:holeLength - vertical(0.5)` |
+| `stem 3 m, ANFO to the toe, primer 0.5 m up` | `fx:chargeBase - vertical(0.5)` (up from the charge base) |
+| `primer 0.3 m above deck 4` | `fx:chargeBase[4] - vertical(0.3)` |
 | `if hole over 5 m then 25% of length else 40% of length` | `fx:holeLength > 5 ? holeLength * 0.25 : holeLength * 0.4` |
 | `25% if hole > 5 m, 40% if 5 to 3 m, 75% if 3 to 1.5 m` | nested ternary on `holeLength` |
 | `25% of the hole length only if the subdrill is 1 m else 35%` | `fx:subdrillLength == 1 ? holeLength * 0.25 : holeLength * 0.35` |
 | `25% of hole length rounded to 0.1` | `fx:Math.round((holeLength * 0.25) * 10) / 10` |
 | `1.5 times the burden, at least 1.6 m` | `fx:Math.max(1.6, 1.5 * burden)` |
 | `powder factor 0.8` (a mass, in a mass field) | `fx:0.8 * burden * spacing * benchHeight` |
+
+Primer distances are measured vertically ([`vertical()`](#verticaldistance)), so they hold on an angled hole.
+A primer **at the toe** with no distance of its own sits 0.3 m off the toe, but only when the toe is in the
+primer's own part of the sentence. Since Kirra 1.1.39.34, *"…, the rest charged to the toe, …, prime with 10 g
+det cord"* is not read as a toe primer: the toe there belongs to the charge, and the primer gives no distance.
 
 **Conditional words** it knows: `if`, `when`, `while`, `then`, `else`/`otherwise`; comparators
 `more than` / `over` / `greater than` (→ `>`), `less than` / `under` / `below` (→ `<`),
@@ -455,6 +461,12 @@ Primers are detonator assemblies positioned at specific depths within the charge
 2. Set the primer depth using a fixed value (in metres) or a formula
 3. Select the **Detonator** product
 4. Select the **Booster** product (or choose "None" for detonating cord)
+
+The **Detonator** list offers only products that can go down a hole: electronic, shock tube and
+electric in-hole initiators, and cord ticked **Use as downline** in the
+[Product Manager](product-manager.md#cord-downline-surface-line-or-both).
+Harness wire, surface connectors and inline connectors are not offered. A primer you edit keeps
+the detonator it already has, even if that product is no longer offered.
 
 ### Primer Depth Formulas
 

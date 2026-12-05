@@ -96,7 +96,11 @@ travels with your KAP and KAT files to sites that have none.
   in metres or in the feet the `.prj` names (international or US survey feet). The false
   easting and northing are read in the grid's own unit.
 - The GeoTIFF export picker lists only Library entries with an EPSG code, because the file
-  must record one.
+  must record one. The code is a label: the coordinates are not converted (see
+  [GeoTIFF Export](../exporting/geotiff-export.md#coordinate-reference-system)).
+- A GeoTIFF import reads the file's own coordinate system, so its picker asks only for the
+  system your Kirra data is in (see
+  [GeoTIFF / Image](../importing/surfaces-and-point-clouds.md#coordinate-system-of-the-file)).
 
 ---
 

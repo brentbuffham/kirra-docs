@@ -60,6 +60,10 @@ was not selected and the mesh imports without its texture.
 A textured mesh opens with the **texture** gradient. It is saved with the project — mesh,
 material and images — and rebuilt with its texture when you reload.
 
+A visible textured mesh on the **texture** gradient prints with the rest of the plan, on the
+Kirra Inbuilt plot and in the map cell of a template, in raster and vector PDF alike. It prints
+as its picture seen from above, as on screen.
+
 To make a flat image from a textured mesh, right-click the surface and choose
 **Send to Image**.
 

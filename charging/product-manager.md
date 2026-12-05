@@ -47,6 +47,19 @@ The **Type** decides which **Initiator Type** you can choose:
 
 Surface connectors, cords and wires also have a **Bidirectional** box.
 
+#### Cord: downline, surface line or both
+
+A **Detonating Cord (downline)** or **Surface Cord** product also says where the cord is used:
+
+| Field | What it does | Default |
+|---|---|---|
+| **Use as downline** | Offers the cord in the primer **Detonator** list. A downline is measured from the collar to the deepest primer, plus the tail | Ticked for **Detonating Cord (downline)** |
+| **Use as surface line** | Offers the cord as a Connect preset and for laying trunks with [Trunk Branch Connect](../blast-design/trunk-branch-connect.md) | Ticked for **Surface Cord** |
+| **Downline tail (m)** | Extra cord for the knot: added once to each downline, and once for each knot where one cord line ties onto another | 0.3 |
+
+Tick both boxes to use one cord product down the holes and on the surface. A **Surface Cord
+Connector** is a device, not a line, so it has neither box.
+
 > **Note:** Ticking **Compressible** on a bulk explosive asks first — Kirra will then work out
 > its loaded density down the hole by gas compression, using the min, max and critical
 > densities.
@@ -98,6 +111,7 @@ When an import holds names you already have, **Import Conflicts** asks what to d
 | A product will not save | A required field is empty | Fill the highlighted field |
 | An initiator role shows *"DOES NOT MATCH TYPE"* | Its **Initiator Type** does not suit its **Type** | Choose a matching role |
 | **Product Check** appears after an import | The imported initiators have problems | Fix them from the list it gives |
+| A cord is in no list. **Product Check** says *"… is ticked neither as a downline nor as a surface line, so no list offers it."* | **Use as downline** and **Use as surface line** are both off | Edit the cord and tick one or both |
 
 ---
 

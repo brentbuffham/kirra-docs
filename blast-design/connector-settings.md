@@ -37,7 +37,7 @@ see the product's name.
 |---|---|
 | **SC** | Surface connector |
 | **HW** | Surface wire (harness or bell wire) |
-| **DC** | Detonating cord |
+| **DC** | Detonating cord ticked **Use as surface line** in the [Product Manager](../charging/product-manager.md#cord-downline-surface-line-or-both) |
 | **CC** | Cord connector — a DRC or bridging detonator |
 
 Click a chip to make it the **active product**. It fills **Delay Amount** and **Connector Color**

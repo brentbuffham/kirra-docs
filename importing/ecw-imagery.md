@@ -26,7 +26,8 @@ appears and the view zooms to fit it. A multi-gigabyte ECW usually takes a few s
 **Latitude / longitude files.** If the ECW is in latitude and longitude, Kirra asks for the
 coordinate system to convert it to, in **Coordinate System Conversion Required**, exactly as for a
 GeoTIFF (see [GeoTIFF / Image](surfaces-and-point-clouds.md#geotiff--image)). Mine grid and other
-projected ECWs import without asking.
+projected ECWs import without asking. Unlike a GeoTIFF, an ECW is converted by its corners, so it
+is stretched to fit rather than redrawn. Over a mine site the difference is small.
 
 **A whole-world image.** A UTM zone only covers a few degrees of longitude, so a map of the
 world needs a world projection. Under **Show**, choose **Non-UTM**, then
@@ -234,6 +235,7 @@ An image still in latitude and longitude shows its cell size in degrees (°/px),
 ## Related topics
 
 - [Surfaces and Point Clouds](surfaces-and-point-clouds.md) (GeoTIFF / Image)
+- [Drape Image](../surfaces/drape-image.md): lay the image over a surface (an ECW drapes from its on-screen overview)
 - [The Import Dialog](import-dialog.md)
 - [Data Explorer](../working-in-kirra/data-explorer.md)
 - [Other Import Formats](other-formats.md) (KAP projects)

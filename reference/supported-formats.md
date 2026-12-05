@@ -74,10 +74,10 @@ See: [DXF Import](../importing/dxf.md) ·
 | Format | Extensions | Import | Export | Notes |
 |---|---|:---:|:---:|---|
 | ESRI Shapefile | `.shp`, `.zip` (in/out) | Yes | Yes | Point, MultiPoint, PolyLine, Polygon, including Z and M variants. Import: select the `.shp` with its `.shx`, `.dbf` and `.prj`, or a `.zip` of them. Export bundles `.shp / .shx / .dbf / .prj` as a ZIP. |
-| GeoTIFF (raster) | `.tif`, `.tiff` | Yes | — | Elevation rasters and RGB / RGBA imagery. |
+| GeoTIFF (raster) | `.tif`, `.tiff` | Yes | — | Elevation rasters and RGB / RGBA imagery. Reads the file's coordinate system; a picture you convert is redrawn onto your system's grid. See [GeoTIFF / Image](../importing/surfaces-and-point-clouds.md#geotiff--image). |
 | ERDAS ECW | `.ecw` | Yes | — | Orthophoto imagery, version 2. Overview plus full detail as you zoom in; transparent black, white or colour; clip to a polygon. See [ECW Imagery](../importing/ecw-imagery.md). |
-| GeoTIFF export | `.tif` + `.prj` | — | Yes | Coloured image of each visible surface, as shown in Kirra. |
-| Elevation GeoTIFF export | `.tif` + `.prj` | — | Yes | Single-band elevation raster of each visible surface. |
+| GeoTIFF export | `.tif` + `.prj` | — | Yes | Coloured image of each visible surface, as shown in Kirra, and of each visible image. Shows each file's size before exporting. |
+| Elevation GeoTIFF export | `.tif` + `.prj` | — | Yes | Single-band elevation raster of each visible surface, in the coordinate system you pick. |
 | KML / KMZ | `.kml`, `.kmz` | Yes | Yes | Google Earth — blast holes and geometry. |
 | GeoJSON | `.geojson`, `.json` | Yes | Yes | Drawings — points, lines, polygons, circles, text. Import projects longitude / latitude into your project; export in project coordinates or WGS84. See [GeoJSON](../importing/other-formats.md#geojson). |
 

@@ -97,6 +97,7 @@ Welcome to the official documentation for **Kirra**, a web-based blasting patter
 - [Surfaces Toolbar](surfaces/surfaces-toolbar.md) — every surface button and its extra methods
   - Build: [Triangulate](surfaces/triangulate.md) · [3D Triangulate (Void Mesh)](surfaces/triangulate-3d.md) · [Extrude KAD to Solid](surfaces/extrude-kad-to-solid.md) · [Contour Surface](surfaces/contours.md)
   - Combine: [Which Boolean?](surfaces/boolean-csg.md) · [Solid Boolean](surfaces/solid-boolean.md) · [Trimesh Boolean](surfaces/trimesh-boolean.md) · [Surface Intersection](surfaces/surface-intersection.md)
+  - Images: [Drape Image](surfaces/drape-image.md)
   - Cut and repair: [Clip Surface](surfaces/clip-surface.md) · [Solid Horizon Slice](surfaces/solid-horizon-slice.md) · [Clean Mesh](surfaces/clean-mesh.md) · [Mesh Editing](surfaces/mesh-editing.md)
 - [Importing Surfaces](surfaces/importing-surfaces.md)
 - [Point Clouds](surfaces/point-clouds.md) — LAS and text clouds: import, big clouds, Cloud Properties, ghosting, printing, LAS export and KAP
