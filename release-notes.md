@@ -2,6 +2,114 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.33
+
+_2026-12-05_
+
+**Bug Fix**
+
+- Textured surfaces print in raster and vector plans again
+- 3D print preview shows one box that matches the printed area
+
+## Release v1.1.39.32
+
+_2026-12-05_
+
+**Feature**
+
+- Holes with no connection show a warning triangle
+- Time Window lists holes that are not connected
+
+**Bug Fix**
+
+- Removing a hole's last tie no longer makes it an initiation point
+
+## Release v1.1.39.31
+
+_2026-12-04_
+
+**Bug Fix**
+
+- The Trunks eye in the Data Explorer now switches the ties display
+
+## Release v1.1.39.30
+
+_2026-12-04_
+
+**Bug Fix**
+
+- Hiding a detonating cord trunk also hides its holes' ties
+- Delete Tie no longer removes hidden ties under a cord
+
+## Release v1.1.39.29
+
+_2026-12-04_
+
+**Feature**
+
+- Clicking a hidden trunk's eye turns the ties display on
+
+**Bug Fix**
+
+- With ties hidden, trunk rows show hidden and cord cannot be picked
+
+## Release v1.1.39.28
+
+_2026-12-04_
+
+**Feature**
+
+- Delete Tie tool removes connectors placed on a cord run
+
+**Bug Fix**
+
+- Right-clicking a hole on a detonating cord run opens the hole
+
+## Release v1.1.39.27
+
+_2026-12-04_
+
+**Bug Fix**
+
+- Right-clicking a hole next to a detonating cord opens the hole again
+
+## Release v1.1.39.26
+
+_2026-12-04_
+
+**Bug Fix**
+
+- A point cloud turned on inside a hidden Point Clouds folder now shows
+- An image turned on inside a hidden Images folder now shows
+
+## Release v1.1.39.25
+
+_2026-12-04_
+
+**Feature**
+
+- Section overview shows the slab as one block that turns with the plane
+- Section Plane rotation runs from -360 to 360 degrees
+
+## Release v1.1.39.24
+
+_2026-12-04_
+
+**Feature**
+
+- Transform keeps its panel open after Apply for repeated transforms
+- Transform adds Apply & Close and Cancel & Close buttons
+- Transform follows a new selection without closing the panel
+
+## Release v1.1.39.23
+
+_2026-12-03_
+
+**Feature**
+
+- Transform tool has a 3D widget: drag arrows to move, rings to rotate
+- Transform tool can use the selection's own axes: along, across and up
+
 ## Release v1.1.39.22
 
 _2026-12-03_
