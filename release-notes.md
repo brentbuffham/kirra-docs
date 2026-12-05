@@ -2,6 +2,44 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.37
+
+_2026-12-05_
+
+**Feature**
+
+- Cord products can be ticked for downline use, surface use, or both
+- Templates can report downline cord metres separately from surface cord
+
+**Bug Fix**
+
+- Trunk and Branch now warns when an inline connector is selected
+- Harness wire and surface connectors no longer appear as primer detonators
+
+## Release v1.1.39.36
+
+_2026-12-05_
+
+**Bug Fix**
+
+- Ask Kirra: base-k held as positions; 300 generated presplit double-up rows; Mac training script
+
+## Release v1.1.39.35
+
+_2026-12-05_
+
+**Bug Fix**
+
+- Ask Kirra shows right answers when a sentence names its booster
+
+## Release v1.1.39.34
+
+_2026-12-05_
+
+**Bug Fix**
+
+- Interpret no longer invents a toe primer from another clause's toe
+
 ## Release v1.1.39.33
 
 _2026-12-05_
