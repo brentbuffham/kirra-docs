@@ -2,6 +2,64 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.46
+
+_2026-12-05_
+
+History not available at the moment.
+
+## Release v1.1.39.45
+
+_2026-12-05_
+
+**Bug Fix**
+
+- The import coordinate dialog no longer closes on an error and hangs
+
+## Release v1.1.39.44
+
+_2026-12-05_
+
+History not available at the moment.
+
+## Release v1.1.39.43
+
+_2026-12-05_
+
+History not available at the moment.
+
+## Release v1.1.39.42
+
+_2026-12-05_
+
+History not available at the moment.
+
+## Release v1.1.39.41
+
+_2026-12-05_
+
+History not available at the moment.
+
+## Release v1.1.39.40
+
+_2026-12-05_
+
+History not available at the moment.
+
+## Release v1.1.39.39
+
+_2026-12-05_
+
+**Bug Fix**
+
+- Ask Kirra: one phrase book; 600 generated whole-hole rows; Mac script retries after npm install
+
+## Release v1.1.39.38
+
+_2026-12-05_
+
+History not available at the moment.
+
 ## Release v1.1.39.37
 
 _2026-12-05_
