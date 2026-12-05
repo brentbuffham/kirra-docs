@@ -2,6 +2,23 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.48
+
+_2026-12-05_
+
+**Bug Fix**
+
+- Send to field no longer warns about holes when only blast reports exist
+
+## Release v1.1.39.47
+
+_2026-12-05_
+
+**Feature**
+
+- Drape a georeferenced image onto a surface as a new textured surface
+- Image Properties and the Surface toolbar open the new Drape dialog
+
 ## Release v1.1.39.46
 
 _2026-12-05_
