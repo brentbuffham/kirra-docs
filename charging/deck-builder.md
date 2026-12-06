@@ -170,6 +170,12 @@ patterns and will tell you plainly when a request is outside what a charge formu
 (rather than guessing). It only works in the Deck Builder (deck length, mass, and primer-depth
 fields).
 
+**Use Ask Kirra (beta).** At the top right of the Deck Builder, next to the hole details, is a **Use Ask Kirra (beta)** tick box,
+off by default. Tick it to let Kirra's charging language model try a sentence first when it describes a whole hole, before
+the translator above. The model is in beta and its results are not guaranteed: check the picture before you click
+**Apply to Hole**, and use **Send this sentence to Kirra** when it gets one wrong. With the box off, the translator reads
+every sentence on its own. (Before Kirra 1.1.39.58 the switch was in **Settings → Developer**, on by default.)
+
 **Things it understands:**
 
 | You type | You get |
