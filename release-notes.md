@@ -2,6 +2,39 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.55
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Interpret reads "two primers: one … and another …"
+
+## Release v1.1.39.54
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Interpret reads product codes with digits without quotes
+- Interpret picks the booster a decked-hole sentence names
+
+## Release v1.1.39.53
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Ask Kirra candidate model switch (Developer panel, dev server only)
+
+## Release v1.1.39.52
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Ask Kirra scorer: "unseen" no longer moves with the training seed
+
 ## Release v1.1.39.51
 
 _2026-12-05_
