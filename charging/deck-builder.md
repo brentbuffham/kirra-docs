@@ -171,7 +171,7 @@ patterns and will tell you plainly when a request is outside what a charge formu
 fields).
 
 **Use Ask Kirra (beta).** At the top right of the Deck Builder, next to the hole details, is the **Use Ask Kirra (beta)**
-button, off by default. Click it (or its words) to let Kirra's charging language model try a sentence first when it
+button (the Kirra logo and those words), off by default. Click it to let Kirra's charging language model try a sentence first when it
 describes a whole hole, before the translator above. The button glows red while it is on; click it again to turn it off.
 The model is in beta and its results are not guaranteed: check the picture before you click
 **Apply to Hole**, and use **Send this sentence to Kirra** when it gets one wrong. With the button off, the translator reads
