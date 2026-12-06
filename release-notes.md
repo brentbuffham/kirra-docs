@@ -2,6 +2,54 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.61
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Transform widget (2D): a drag that ends badly can no longer get stuck
+
+## Release v1.1.39.60
+
+_2026-12-06_
+
+**Feature**
+
+- Transform widget handles now show in the 2D view
+
+## Release v1.1.39.59
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Ask Kirra reads detonator, booster and gas bag product codes
+
+## Release v1.1.39.58
+
+_2026-12-06_
+
+**Feature**
+
+- Deck Builder has a Use Ask Kirra (beta) tick box, off by default
+
+## Release v1.1.39.57
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Interpret no longer takes a gas bag code as the explosive
+
+## Release v1.1.39.56
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Interpret reads a booster named by its product as a primer
+
 ## Release v1.1.39.55
 
 _2026-12-06_
