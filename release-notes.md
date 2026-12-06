@@ -2,6 +2,45 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.66
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Ask Kirra no longer doubles up the top stick unless the sentence asks
+
+## Release v1.1.39.65
+
+_2026-12-06_
+
+**Feature**
+
+- Ask Kirra (beta) has a new charging model that shows fewer wrong answers
+- The Ask Kirra model list names the default model
+
+## Release v1.1.39.64
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Ask Kirra switch is one button; the model list greys out while it is off
+
+## Release v1.1.39.63
+
+_2026-12-06_
+
+**Bug Fix**
+
+- Ask Kirra switch in the Deck Builder now matches the header text size
+
+## Release v1.1.39.62
+
+_2026-12-06_
+
+History not available at the moment.
+
 ## Release v1.1.39.61
 
 _2026-12-06_
