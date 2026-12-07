@@ -2,6 +2,34 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.72
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Font Lock stays on after reloading and saving a project
+
+## Release v1.1.39.71
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Fragments on a large point cloud no longer run out of memory
+
+## Release v1.1.39.70
+
+_2026-12-07_
+
+**Feature**
+
+- Large point clouds import several times faster
+
+**Bug Fix**
+
+- A rare stall while loading point clouds now reports clearly
+
 ## Release v1.1.39.69
 
 _2026-12-07_
