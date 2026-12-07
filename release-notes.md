@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.73
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Clearing fragments lets the point cloud save in the project again
+
 ## Release v1.1.39.72
 
 _2026-12-07_
