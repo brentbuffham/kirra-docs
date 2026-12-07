@@ -2,6 +2,34 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.76
+
+_2026-12-08_
+
+**Feature**
+
+- Projects can now carry up to 3.5 GB of point clouds
+
+**Bug Fix**
+
+- Saving a project with a large point cloud shows its progress
+
+## Release v1.1.39.75
+
+_2026-12-07_
+
+**Bug Fix**
+
+- A KAP save writes each cloud's laz into a scratch file, not one buffer
+
+## Release v1.1.39.74
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Opening a large project file no longer loads the whole file into memory
+
 ## Release v1.1.39.73
 
 _2026-12-07_
