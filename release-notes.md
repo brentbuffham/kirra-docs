@@ -2,6 +2,16 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.67
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Very large point clouds now import without a storage refusal
+- Crop on a large point cloud no longer crashes
+- A failed point cloud edit keeps the original cloud
+
 ## Release v1.1.39.66
 
 _2026-12-06_
