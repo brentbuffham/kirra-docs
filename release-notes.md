@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.69
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Ci: web deploy uses upload-pages-artifact v5 and deploy-pages v5 (were v3 / v4)
+
+## Release v1.1.39.68
+
+_2026-12-07_
+
+**Bug Fix**
+
+- Saving a project with point clouds uses less memory
+
 ## Release v1.1.39.67
 
 _2026-12-07_
