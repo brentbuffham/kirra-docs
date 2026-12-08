@@ -2,6 +2,55 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.81
+
+_2026-12-08_
+
+**Feature**
+
+- Picking rocks in a point cloud is much faster
+
+**Bug Fix**
+
+- Rock edits work on a point cloud reopened from a project file
+
+## Release v1.1.39.80
+
+_2026-12-08_
+
+**Bug Fix**
+
+- DXF faces with four corners import whole, not as half-triangles
+
+## Release v1.1.39.79
+
+_2026-12-08_
+
+**Bug Fix**
+
+- Ci: the Pages deploy runs as its own job after the build
+
+## Release v1.1.39.78
+
+_2026-12-08_
+
+**Feature**
+
+- Very large DXF files load the layers you pick, without running out of memory
+- Big DXF point layers become point clouds, triangles become surfaces
+
+## Release v1.1.39.77
+
+_2026-12-08_
+
+**Feature**
+
+- Very large DXF files are scanned and their layers listed instead of failing
+
+**Bug Fix**
+
+- A DXF that cannot be read now says why
+
 ## Release v1.1.39.76
 
 _2026-12-08_
