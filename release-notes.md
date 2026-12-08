@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.82
+
+_2026-12-08_
+
+**Feature**
+
+- Legacy SHOTPlus 5 blast files import with holes, i-kon wiring and firing times
+
 ## Release v1.1.39.81
 
 _2026-12-08_
