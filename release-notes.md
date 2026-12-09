@@ -2,6 +2,40 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.85
+
+_2026-12-09_
+
+**Feature**
+
+- SHOTPlus imports bring in the blast's face and bench surfaces
+
+## Release v1.1.39.84
+
+_2026-12-09_
+
+**Feature**
+
+- SHOTPlus .sp2 import reads the file's decks, products and primers
+- SHOTPlus 4.06 .sp2 blasts now import
+- SHOTPlus import asks i-kon III or II for i-kon blasts
+
+**Bug Fix**
+
+- SHOTPlus .sp2 hole bearings now import correctly
+
+## Release v1.1.39.83
+
+_2026-12-09_
+
+**Feature**
+
+- Ask Kirra reads slang product words: prill, AN/FO, snags, sausages, pento
+
+**Bug Fix**
+
+- Ask Kirra reads a product word with one letter misspelt
+
 ## Release v1.1.39.82
 
 _2026-12-08_
