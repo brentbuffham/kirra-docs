@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.87
+
+_2026-12-09_
+
+**Bug Fix**
+
+- Merging crossing vertical walls no longer leaves holes or a doubled sheet
+
+## Release v1.1.39.86
+
+_2026-12-09_
+
+**Bug Fix**
+
+- Ask Kirra training: Brent's banded short-hole charge sentence and five rewordings
+
 ## Release v1.1.39.85
 
 _2026-12-09_
