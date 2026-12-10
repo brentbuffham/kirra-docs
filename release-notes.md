@@ -2,6 +2,19 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.88
+
+_2026-12-10_
+
+**Feature**
+
+- Deck Builder formulas can be built by plugging chips together
+- Formula Builder warns when part of a formula can never be used
+
+**Bug Fix**
+
+- Formula errors now say why the formula could not be read
+
 ## Release v1.1.39.87
 
 _2026-12-09_
