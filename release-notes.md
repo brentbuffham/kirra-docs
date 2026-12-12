@@ -2,6 +2,37 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.92
+
+_2026-12-11_
+
+**Feature**
+
+- Ask Kirra reads HANFO as heavy ANFO, a non-gassed blend
+
+## Release v1.1.39.91
+
+_2026-12-11_
+
+**Bug Fix**
+
+- Ask Kirra training: phrase book 5, 360 gold rows
+
+## Release v1.1.39.90
+
+_2026-12-11_
+
+**Feature**
+
+- Formula blocks take typed numbers over placeholders like kg
+- Products can be dragged or clicked into a formula block's product slot
+
+## Release v1.1.39.89
+
+_2026-12-11_
+
+History not available at the moment.
+
 ## Release v1.1.39.88
 
 _2026-12-10_
