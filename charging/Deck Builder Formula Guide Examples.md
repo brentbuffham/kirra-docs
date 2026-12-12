@@ -59,7 +59,7 @@ Boolean evaluator accepts string equality (e.g. `holeType == "Production"`); num
 | | `inertLength` | m | sum of all INERT deck lengths |
 | | `airLength` | m | sum of INERT/Air deck lengths |
 | | `waterLength` | m | sum of INERT/Water deck lengths |
-| Indexed | `deckBase[N]` | m | base depth of deck N (1-based, 1 = deepest) |
+| Indexed | `deckBase[N]` | m | base depth of deck N, counted down from the collar (1 = the deck at the collar) |
 | | `deckTop[N]` | m | top depth of deck N |
 | | `deckLength[N]` | m | length of deck N |
 | | `deckDensity[N]` | g/cc | effective density of deck N's product *(v1.0.272+)* — adapts to product swaps |
@@ -68,7 +68,7 @@ Boolean evaluator accepts string equality (e.g. `holeType == "Production"`); num
 | | `chargeLength[N]` | m | length of charge-only deck N |
 | | `chargeDensity[N]` | g/cc | effective density of charge-only deck N *(v1.0.272+)* |
 
-Undefined indexed variables resolve to `0` — use `> 0` as the "does this deck exist?" test.
+A deck number the rule doesn't have gives no answer, and neither does the whole formula. There is no test for whether a deck exists.
 
 ### Functions
 
@@ -174,7 +174,7 @@ Worked examples grouped by use case. Every example follows the format:
 2. **For shorter holes** — fall back to a Chiappetta SDoB target of 1.5 with ANFO density 0.82, because the diameter rule under-stems short holes where confinement matters more.
 3. **Round up to the nearest 0.1 m** (`Math.ceil(... * 10) / 10`) so the stemming truck's 100 mm increment always meets or exceeds the design — never under-stems.
 
-The `holeDiameter * 35 / 1000` converts mm to metres in-line, so the threshold scales with diameter automatically. Same for `holeDiameter * 25 / 1000`. This is a real production stem rule used at several Pilbara iron-ore operations — one formula replaces three pages of look-up tables.
+The `holeDiameter * 35 / 1000` converts mm to metres in-line, so the threshold scales with diameter automatically. Same for `holeDiameter * 25 / 1000`.
 
 ---
 
@@ -206,7 +206,7 @@ The `holeDiameter * 35 / 1000` converts mm to metres in-line, so the threshold s
 
 The `ppvKG` function returns the maximum charge mass (kg) at this hole that keeps PPV at the monitor below the target, using the site law `PPV = K · (D/√Q)^(−b)`.
 
-Below are **seven progressive variants** of the same compliance goal — same monitor `(36153.16, 156036.286)`, same target `4 mm/s`, same site constants `K=1140, b=1.6`. Increasing complexity from basic to production-grade.
+Below are **five variants** of the same compliance goal — same monitor `(36153.16, 156036.286)`, same target `4 mm/s`, same site constants `K=1140, b=1.6`. Deck 1 is the stemming at the collar and Deck 2 is the charge below it.
 
 #### Example: PPV Mass to be Compliant #1 (baseline two-deck)
 
@@ -243,31 +243,6 @@ Below are **seven progressive variants** of the same compliance goal — same mo
 
 **Description:** Ternary lives **inside** the density argument of `massLength`. Deep holes (>8 m) use emulsion density 1.15; shallow holes use ANFO at 0.82. Pair with a swap rule on Deck 2 to ensure the product matches the density used here.
 
-#### Example: PPV Mass to be Compliant #6 ("if charge below exists" ternary)
-
-> Deck[1] Base = `fx:deckBase[2]>0?deckBase[2]-0.3:holeLength-(massLength(ppvKG(36153.16,156036.286,4.0,1140,1.6),0.82))`
-
-**Description:** *"If a second charge deck exists, sit the stem 0.3 m above it. Otherwise, size the stem so the PPV-limited charge fits between the stem base and the toe."* Pattern: **if something exists and you want THAT number → use it; else use the formula number.** Uses `> 0` as the "does it exist?" test because undefined indexed variables resolve to `0`.
-
-#### Example: PPV Mass to be Compliant #7 (nested ternary — full coverage)
-
-> Deck[1] Base =
-> ```
-> fx:deckBase[2]>0
->   ? Math.max(deckBase[2]-0.3,2.0)
->   : (holeLength>8
->       ? Math.min(holeLength-(massLength(ppvKG(36153.16,156036.286,4.0,1140,1.6),1.15)),holeLength-1.0)
->       : Math.max(holeLength-(massLength(ppvKG(36153.16,156036.286,4.0,1140,1.6),0.82)),1.5))
-> ```
-
-**Description:** Three-way branch:
-
-1. **Second charge exists** → sit stem 0.3 m above it, but never closer than 2.0 m to the collar.
-2. **No second charge, hole deep (>8 m)** → use emulsion (1.15), with stem capped to leave at least 1.0 m of charge.
-3. **No second charge, hole shallow** → use ANFO (0.82), with stem at least 1.5 m.
-
-Production-grade form — every edge case from #3–#6 collapsed into one formula. Once verified against site data it becomes a rule template applied across an entire pattern.
-
 ---
 
 ### Pattern 5 — Multi-deck chains (decked charges)
@@ -281,13 +256,17 @@ Production-grade form — every edge case from #3–#6 collapsed into one formul
 
 **Description:** Stem (30 %) + upper charge (2.0 m fixed) + air gap (1.5 m) + lower charge (fills remainder to toe). Each deck's top references the previous deck's base — moving the stem ripples the whole chain. Used to limit peak particle velocity at depth while still loading the bottom of the hole.
 
-#### Example: Charge plus water deck (wet holes)
+#### Example: Charge above a water deck
 
-> Deck[1] Type = INERT (Stemming), Top = `0`, Base = `fx:holeLength-chargeLength-1.0`
+> Deck[1] Type = INERT (Stemming), Top = `0`, Base = `fx:holeLength*0.3`
 > Deck[2] Type = COUPLED (Emulsion), Top = `fx:deckBase[1]`, Base = `fx:holeLength-1.0`
 > Deck[3] Type = INERT (Water), Top = `fx:deckBase[2]`, Base = `fx:holeLength`
 
-**Description:** Water deck at the toe to dampen toe burden in wet holes. Note `chargeLength` in the stem formula self-references the sum of all charge decks — Kirra resolves this through the dependency graph as the layout is computed.
+**Description:** The bottom 1 m of the hole is water, with the charge sitting on top of it and stemming over the first 30 %.
+
+**Worked answer, 10 m hole:** stemming 0 to 3 m (10 × 0.3), emulsion 3 to 9 m (10 − 1), water 9 to 10 m.
+
+Don't size the stemming from `chargeLength` here. The charge starts where the stemming ends, so each would be waiting for the other, and the hole comes out with no explosive.
 
 ---
 
@@ -329,11 +308,22 @@ Production-grade form — every edge case from #3–#6 collapsed into one formul
 
 **Description:** If the hole has any water deck above this charge (`waterLength > 0`), use emulsion density (1.25); otherwise ANFO (0.82). Combines the rule "wet holes need emulsion" with the mass-to-length conversion in one expression.
 
-#### Example: Bench-floor vs PPV-bound (whichever wins)
+#### Example: PPV limit or half the hole, whichever is tighter
 
-> Deck[2] Top = `fx:Math.min(holeLength-massLength(ppvKG(36153.16,156036.286,4,1140,1.6),0.82),holeLength*0.5)`
+> Deck[1] Type = INERT (Stemming), Top = `0`, Base = `fx:deckTop[2]`
+> Deck[2] Type = COUPLED (ANFO)
+> Deck[2] Top = `fx:Math.max(holeLength-massLength(ppvKG(36153.16,156036.286,4,1140,1.6),0.82),holeLength*0.5)`
+> Deck[2] Base = `fx:holeLength`
 
-**Description:** Charge top sits at whichever is shallower — the PPV-limited length, or 50 % of hole length. Useful when a regulatory PPV cap is sometimes more permissive than the production powder-factor target; this formula always picks the more restrictive limit.
+**Description:** The charge never goes above the PPV limit, and never fills more than the bottom half of the hole. Depths are measured down from the collar, so the **deeper** top is the **shorter** charge. That is why this uses `Math.max`. `Math.min` would pick the longer charge and go over the limit.
+
+**Worked answers, 10 m hole, 115 mm, ANFO at 8.517 kg/m:**
+
+| Monitor distance | PPV allows | Top from PPV | Half the hole | Charge top | Loaded |
+|---|---|---|---|---|---|
+| 100 m | 8.5 kg | 10 − 1.00 = 9.00 m | 5 m | 9.00 m | 8.5 kg |
+| 200 m | 34.2 kg | 10 − 4.01 = 5.99 m | 5 m | 5.99 m | 34.2 kg |
+| 400 m | 136.6 kg | above the collar | 5 m | 5 m | 42.6 kg |
 
 ---
 
@@ -417,15 +407,17 @@ A combined SDoB+PPV formula has two valid homes. Choose based on what you want t
 
 Both `sdobStem(...)` and `holeLength - massLength(...)` return stem lengths in metres — they can be compared and `max`-ed directly. **No conversion needed**, which is why this is the canonical form.
 
-**Mass field form** (cleaner after Mass-formula support ships):
+**Mass form:**
 
-> Deck[1] Type = INERT (Stemming), Top = `0`, Base = (any scaling — e.g. VR Variable)
+> Deck[1] Type = INERT (Stemming), Top = `0`, Base = `fx:deckTop[2]`
 > Deck[2] Type = COUPLED (ANFO)
-> Deck[2] Top = `fx:deckBase[1]`
+> Deck[2] Top = *(leave blank)*
 > Deck[2] Base = `fx:holeLength`
-> Deck[2] Mass = `fx:Math.min(ppvKG(...), sdobKg(1.4,"ANFO"))`
+> Deck[2] Mass = `fx:Math.min(ppvKG(36153.16,156036.286,4,1140,1.6),sdobKg(1.4,"ANFO"))`
 
-Where `sdobKg(targetSDoB, product)` would be a Phase 2 helper that returns the SDoB-compliant kg directly. **Until that helper exists, the Mass field can't naturally express SDoB constraints** — keep SDoB logic in the Stem Base, and put `fx:ppvKG(...)` alone in Mass if you want PPV-only mass control.
+`sdobKg(targetSDoB, product)` gives the SDoB limit in kilograms, so both limits are masses and `Math.min` picks the smaller. Pattern 10 has the worked answers.
+
+> **Warning:** Leave Deck 2's **Top** blank. A mass only sets the charge when Top **or** Base is blank. With both filled in, the mass is information only: the charge fills from Top to Base, and the PPV and SDoB limits do nothing. You can check this in **Save As Rule**, where each deck has its own **Top**, **Base** and **Mass** boxes.
 
 **Rule of thumb:**
 
@@ -434,7 +426,7 @@ Where `sdobKg(targetSDoB, product)` would be a Phase 2 helper that returns the S
 - **Two constraints, one length + one mass (SDoB + PPV)?** Stem Base, convert PPV to a length via `holeLength - massLength(ppvKG(...), "Product")`.
 - **Two constraints, both mass-based (PPV + powder factor cap)?** Mass field, with `Math.min(...)`.
 
-The Pattern 9 examples above all sit in Stem Base because SDoB is fundamentally a stem-length rule. The Mass-field equivalents exist but require an inverse function (`sdobKg`) that's not yet in the engine.
+The Pattern 9 examples above all sit in Stem Base because SDoB is fundamentally a stem-length rule. Pattern 10 writes the same two limits as masses.
 
 ---
 
@@ -449,15 +441,15 @@ This treats `holeLength` as a function and throws `TypeError: holeLength is not 
 
 **2. Case-sensitivity.** `holength` ≠ `holeLength`. Typos throw `ReferenceError` and the field stays blank.
 
-**3. Indexed variables are 1-based, deepest first.** `deckBase[1]` is the deepest deck in the hole, `deckBase[2]` the next one up, etc. This matches the section-view ordering and is the opposite of insertion order in some rule engines.
+**3. Decks are numbered from the collar down.** `deckBase[1]` is the base of the deck at the collar, usually the stemming. `deckBase[2]` is the next deck down.
 
-**4. Undefined indexed variables resolve to `0`.** There is no `isDefined()` — use `> 0` as the existence test: `deckBase[2] > 0 ? ... : ...`.
+**4. Use only deck numbers the rule has.** A formula that names a deck that isn't there has no answer at all, not `0`. There is no test for whether a deck exists, so write one rule for each deck layout.
 
 **5. `ppvKG`'s first two args are the MONITOR, not the hole.** The function is bound to the hole's collar internally. Pass monitor UTM coordinates as `(x, y)`. If you want hole-to-hole modelling, pass another hole's coordinates.
 
 **6. Use product names (`"ANFO"`) over literal densities (`0.82`).** Density spec changes at site happen — product-name lookups adapt; literal numbers don't.
 
-**7. Ternaries chain right-to-left.** `a ? b : c ? d : e` parses as `a ? b : (c ? d : e)`. Add explicit parens for three-way branches — see PPV #7.
+**7. Ternaries chain right-to-left.** `a ? b : c ? d : e` parses as `a ? b : (c ? d : e)`. Add explicit parens for three-way branches.
 
 **8. The `fx:` prefix is CSV-safe; the `=` prefix is not.** Excel will treat `=…` as a formula on CSV import and may evaluate it incorrectly (or worse, as a security exploit vector). Always use `fx:` for anything that leaves Kirra.
 
@@ -473,39 +465,48 @@ When Custom CSV charging export/import is enabled, every formula string survives
 
 **Editing the evaluated number in CSV does not re-trigger the formula.** The imported number wins until the next "Apply Charge Rule" runs.
 
-In the Mass field (v1.0.271+) and rule-template mass slot (v1.0.273+), PPV examples #1–#7 collapse to:
-
-> Deck[2] Type = COUPLED (ANFO)
-> Deck[2] Top = `fx:deckBase[1]`
-> Deck[2] Base = `fx:holeLength`
-> Deck[2] Mass = `fx:ppvKG(36153.16,156036.286,4,1140,1.6)`
-
-— no `massLength` wrapping, no arithmetic in the stem. The stem deck above auto-scales to fill the remainder when its Scaling Mode is set to VR (Variable). On product swap, the Mass cell shows the evaluated kg as a plain number so the user can edit it directly, or re-enter `fx:` to restore the formula.
+A rule can also carry the limit as a mass, with no `massLength` in the stemming. See Pattern 10.
 
 ---
 
 ## Pattern 10 — SDoB + PPV combined (Mass field with `sdobKg`)
 
-The `sdobKg` function is the **inverse of `sdobStem`** — it returns the deck mass that achieves a target SDoB at the current hole length and diameter. Combined with `ppvKG` (which returns PPV-allowable mass), this gives the cleanest production-grade form: both constraints expressed as masses in one Mass-field expression.
+The `sdobKg` function is the **inverse of `sdobStem`** — it returns the deck mass that achieves a target SDoB at the current hole length and diameter. Combined with `ppvKG` (which returns PPV-allowable mass), it puts both limits in one Mass formula.
 
 #### Example: PPV-or-SDoB compliant — whichever is more restrictive
 
-> Deck[1] Type = INERT (Stemming), Top = `0`, Base = (VR Variable scaling — auto-fills above charge)
+> Deck[1] Type = INERT (Stemming), Top = `0`, Base = `fx:deckTop[2]`
 > Deck[2] Type = COUPLED (ANFO)
-> Deck[2] Top = `fx:deckBase[1]`
+> Deck[2] Top = *(leave blank)*
 > Deck[2] Base = `fx:holeLength`
 > Deck[2] Mass = `fx:Math.min(ppvKG(36153.16,156036.286,4,1140,1.6),sdobKg(1.4,"ANFO"))`
 
-**Description:** *"Use the smaller of (a) the PPV-allowable mass for 4 mm/s at the monitor, or (b) the mass that gives an SDoB of 1.4 with ANFO."* Both constraints checked per-hole — every hole gets the more conservative limit automatically. The stem deck above auto-fills the remainder (set its Scaling Mode to VR, no formula needed).
+**Description:** *"Use the smaller of (a) the PPV-allowable mass for 4 mm/s at the monitor, or (b) the mass that gives an SDoB of 1.4 with ANFO."* The charge sits on the toe, its top is set by the mass, and the stemming fills down to it.
+
+> **Warning:** Leave Deck 2's **Top** blank. A mass only sets the charge when Top **or** Base is blank. With both filled in, the mass is information only: the charge fills from Top to Base, and the PPV and SDoB limits do nothing. You can check this in **Save As Rule**, where each deck has its own **Top**, **Base** and **Mass** boxes.
+
+**Worked answers, 10 m hole, 115 mm, ANFO at 8.517 kg/m.** `sdobKg(1.4,"ANFO")` is 64.6 kg on this hole: the top 1.15 m of charge (10 × 0.115 m) weighs 9.79 kg, so the stemming is 1.4 × ∛9.79 − 1.15 ÷ 2 = 2.42 m, and the 7.58 m below it holds 64.6 kg.
+
+| Monitor distance | PPV allows | Smaller limit | Charge length | Stemming | Loaded |
+|---|---|---|---|---|---|
+| 100 m | 8.5 kg | PPV | 8.5 ÷ 8.517 = 1.00 m | 0 to 9.00 m | 8.5 kg |
+| 200 m | 34.2 kg | PPV | 34.2 ÷ 8.517 = 4.01 m | 0 to 5.99 m | 34.2 kg |
+| 400 m | 136.6 kg | SDoB | 64.6 ÷ 8.517 = 7.58 m | 0 to 2.42 m | 64.6 kg |
+
+Keep a second limit next to `ppvKG`. On its own, at 400 m it allows 136.6 kg, which is more than the hole holds, so the charge would fill to the collar with no stemming.
 
 #### Example: SDoB-only mass target
 
+> Deck[1] Base = `fx:deckTop[2]`
+> Deck[2] Top = *(leave blank)*, Base = `fx:holeLength`
 > Deck[2] Mass = `fx:sdobKg(1.5,"ANFO")`
 
 **Description:** Sets the charge mass to whatever delivers a Chiappetta SDoB of 1.5 at this hole. Equivalent to the older Stem Base form `fx:sdobStem(1.5,"ANFO")` but expressed in kg instead of stem length. Use whichever side of the equation makes the design intent clearer.
 
 #### Example: SDoB with truck-loadable rounding
 
+> Deck[1] Base = `fx:deckTop[2]`
+> Deck[2] Top = *(leave blank)*, Base = `fx:holeLength`
 > Deck[2] Mass = `fx:Math.round(sdobKg(1.5,"ANFO")/5)*5`
 
 **Description:** Rounds the SDoB-target mass to the nearest 5 kg — useful when loading is hand-weighed or the truck dispenses in fixed increments. Use `Math.ceil(... / 5) * 5` if you must never under-charge.

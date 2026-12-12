@@ -229,7 +229,7 @@ The PPV flow understands several refinements:
   confinement limit wins.
 - **3D distance** — say *"3D"* or *"slant"* and Kirra uses each monitor's elevation
   (`ppvKG3D(...)`) instead of the horizontal distance.
-- **One named monitor** — *`monitor "FMG_A1_M01"`* restricts the formula to that single monitor
+- **One named monitor** — *`monitor "Monitor 1"`* restricts the formula to that single monitor
   (an unknown name returns a clear error).
 - **Probability of exceedance** — *"1% probability of exceedance"* or *"1 in 100 blasts may
   exceed"* designs to a confidence buffer using each monitor's **site σ** (`ppvKGPoE(...)`); the
