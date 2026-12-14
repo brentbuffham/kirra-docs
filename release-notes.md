@@ -2,6 +2,24 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.94
+
+_2026-12-15_
+
+**Feature**
+
+- Ask Kirra beta answers only when three trained models agree
+- Ask Kirra reads more whole-hole sentences, refusing only real clashes
+- A charge mass formula now acts as a limit; the stemming follows
+- PPV charge limits take every setting from a named monitor
+- Hole section view marks where surfaces cross the hole
+- Edit Deck explains the packaged stick formulas for pre-split decks
+
+**Bug Fix**
+
+- A zero mass limit leaves the deck uncharged and warns
+- Exceedance band words now match the Voronoi legend
+
 ## Release v1.1.39.92
 
 _2026-12-11_
