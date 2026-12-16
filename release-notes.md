@@ -2,6 +2,15 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.95
+
+_2026-12-16_
+
+**Bug Fix**
+
+- Deck Builder shows the clicked hole's own charge after Apply Rule
+- Same hole number in another blast now refreshes the Deck Builder
+
 ## Release v1.1.39.94
 
 _2026-12-15_
