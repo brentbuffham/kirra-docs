@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.102
+
+_2026-12-19_
+
+**Feature**
+
+- Third-party licences listed from the welcome screen
+
+## Release v1.1.39.101
+
+_2026-12-19_
+
+**Bug Fix**
+
+- Remove the vendored d3 bundle
+
 ## Release v1.1.39.100
 
 _2026-12-18_
