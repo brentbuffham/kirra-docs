@@ -2,6 +2,23 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.100
+
+_2026-12-18_
+
+**Feature**
+
+- Stats can be moved, folded to the cursor line, or hidden
+- Legend and stats buttons are larger and easier to read
+
+## Release v1.1.39.99
+
+_2026-12-18_
+
+**Feature**
+
+- Legends can be dragged to a new spot, and reset with a right-click
+
 ## Release v1.1.39.98
 
 _2026-12-18_
