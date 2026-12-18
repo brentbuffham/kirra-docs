@@ -2,6 +2,23 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.97
+
+_2026-12-18_
+
+**Feature**
+
+- New colour picker with lighter and darker swatch rows
+- Colour picker hex box and colour square, closes with Escape
+
+## Release v1.1.39.96
+
+_2026-12-18_
+
+**Bug Fix**
+
+- Remove twelve unused npm packages
+
 ## Release v1.1.39.95
 
 _2026-12-16_
