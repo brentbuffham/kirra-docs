@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.98
+
+_2026-12-18_
+
+**Bug Fix**
+
+- Docked panel title bars are slimmer, slightly darker, with bold titles
+
 ## Release v1.1.39.97
 
 _2026-12-18_
