@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.103
+
+_2026-12-19_
+
+**Feature**
+
+- Privacy statement on the welcome screen
+
 ## Release v1.1.39.102
 
 _2026-12-19_
