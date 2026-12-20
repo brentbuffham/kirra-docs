@@ -2,6 +2,63 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.110
+
+_2026-12-20_
+
+**Feature**
+
+- Blast animation shows the burn front: initiated holes and the front gap
+
+## Release v1.1.39.109
+
+_2026-12-20_
+
+**Feature**
+
+- Blast animation burn front: faint ring when initiated, brighter when the hole fires
+
+**Bug Fix**
+
+- Blast animation rings no longer build up where they overlap
+- Blast animation colours stay visible in light mode
+
+## Release v1.1.39.108
+
+_2026-12-20_
+
+**Feature**
+
+- Blast animation shows surface initiation in yellow before each hole fires in red
+
+**Bug Fix**
+
+- Blast animation plays smoothly on large blasts in 2D and 3D
+
+## Release v1.1.39.107
+
+_2026-12-20_
+
+**Feature**
+
+- Import Timing: escape file names, errors and blast names in its messages
+
+## Release v1.1.39.106
+
+_2026-12-20_
+
+**Feature**
+
+- Import Timing reads VXT, VS3 and SPF files
+
+## Release v1.1.39.105
+
+_2026-12-20_
+
+**Bug Fix**
+
+- Hillshade colour shows as a colour swatch again
+
 ## Release v1.1.39.104
 
 _2026-12-20_
