@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.104
+
+_2026-12-20_
+
+**Bug Fix**
+
+- Opening a metric project no longer asks to switch to metric
+
 ## Release v1.1.39.103
 
 _2026-12-19_
