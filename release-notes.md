@@ -2,6 +2,38 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.114
+
+_2026-12-21_
+
+**Bug Fix**
+
+- Voronoi, slope and relief views update straight after moving a hole
+
+## Release v1.1.39.113
+
+_2026-12-21_
+
+**Bug Fix**
+
+- Moving holes on large blasts updates volumes about ten times faster
+
+## Release v1.1.39.112
+
+_2026-12-21_
+
+**Bug Fix**
+
+- Editing hole properties on large blasts no longer stalls the tree
+
+## Release v1.1.39.111
+
+_2026-12-21_
+
+**Bug Fix**
+
+- Large blasts redraw faster when zoomed in
+
 ## Release v1.1.39.110
 
 _2026-12-20_
