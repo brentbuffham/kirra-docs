@@ -2,6 +2,30 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.117
+
+_2026-12-21_
+
+**Feature**
+
+- Blast animation steps follow the play speed, down to fractions of a millisecond
+
+## Release v1.1.39.116
+
+_2026-12-21_
+
+**Bug Fix**
+
+- Spacing check and charging see burden and spacing edits straight away
+
+## Release v1.1.39.115
+
+_2026-12-21_
+
+**Bug Fix**
+
+- Panning with the Voronoi view on is smoother on large blasts
+
 ## Release v1.1.39.114
 
 _2026-12-21_
