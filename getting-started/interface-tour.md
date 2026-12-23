@@ -321,12 +321,38 @@ A popped-out panel works as it does in Kirra: its fields, buttons and colour pic
 there, the dialogs it opens (such as **Add Product**) open in that window, and it follows the
 light or dark theme.
 
+A docked panel has a slim title bar, a shade darker than the buttons, with the panel's name in
+bold. Its buttons turn red when you point at them.
+
 Panels that dock and pop out include the Data Explorer, **Find / Select / Zoom**, **Edit Hole**,
 **Deck Builder**, **Product Manager**, **Charge Check**, **Insert Holes**, **Harness Wire
 Assignment**, **Trunk Properties**, **Network Properties**, **Electronic Timing**, **Pattern
 Templates**, **Hole Section View**, **Section Plane**, Transform, **Cloud Properties**,
 **Fragments**, Facets, **Surface Contours**, **Solid Slice**, **Voronoi Options**, **Time Window**,
 **Blast Animation** and **Print Settings**. Short one-off prompts do not.
+
+---
+
+## Choosing a colour
+
+Wherever Kirra lets you set a colour, such as the drawing colour or the connector colour, the
+control is a small coloured chip. Click the chip to open the colour picker beside it.
+
+The picker opens compact, with a **Colour** title bar:
+
+- **Swatches**: five rows of ten. From the top: light tints, bright colours, darker shades, the
+  darkest shades, and greys from black to white. Click a swatch to use it; point at a swatch to see
+  its hex code.
+- **Hex box**: type a colour as a hex code, such as `#FF8800`. The colour changes as soon as the
+  code is complete. Press **Enter**, or click away from the box, to keep it.
+- **More…** adds a colour square and a hue strip. Pick the hue on the strip, then drag in the square
+  to set how strong and how bright the colour is. Click **Less** to hide them again.
+
+The colour changes as you pick, so you can see it on the canvas straight away. Close the picker
+with the **×**, the **Escape** key, or a click anywhere outside it. **Escape** closes only the
+picker; the dialog underneath stays open. Clicking the chip again also closes it.
+
+The picker works the same in a panel you have popped out into its own window.
 
 ---
 

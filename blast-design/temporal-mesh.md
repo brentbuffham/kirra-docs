@@ -54,7 +54,7 @@ Apply button.
 | **Z Magnification** | 1 | Height exaggeration in 3D, from **0.1** (flat) to **5** (strong) |
 | **Transparency** | 0.7 | Opacity, from 0 (fully transparent) to 1 (fully opaque) |
 
-Click a stop's colour swatch to pick its colour.
+Click a stop's colour swatch to pick its colour (see [Choosing a colour](../getting-started/interface-tour.md#choosing-a-colour)).
 
 Footer buttons:
 

@@ -92,7 +92,8 @@ Each value is greyed out while the box above it is unticked.
 
 **Transparent colour**
 - Tick it to remove pixels close to one colour, such as a coloured no-data fill.
-- **Colour**: the colour to remove. Click the swatch to choose it, or use the eyedropper (below).
+- **Colour**: the colour to remove. Click the swatch to choose it in the
+  [colour picker](../getting-started/interface-tour.md#choosing-a-colour), or use the eyedropper (below).
 - **Tolerance below** and **Tolerance above**: how far below and above that colour (0-255) each of
   red, green and blue may be and still be removed. The default is 10 each way. Higher values
   remove a wider band of shades.

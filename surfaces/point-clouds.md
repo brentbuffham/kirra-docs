@@ -221,7 +221,8 @@ again). One row for each class in the cloud, with:
 - the class number and name (**2 – Ground**) and how many points it holds. Standard LAS classes
   show their standard name; a class the file named, or one you added with
   [Categorise](#categorise), shows that name; a class with no name shows **Class 70**,
-- a colour swatch: click it to change that class's colour. Classes start with a standard colour.
+- a colour swatch: click it to change that class's colour in the
+  [colour picker](../getting-started/interface-tour.md#choosing-a-colour). Classes start with a standard colour.
 
 ### Statistics tab
 
