@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.119
+
+_2026-12-23_
+
+**Bug Fix**
+
+- Christmas on the welcome screen
+
 ## Release v1.1.39.118
 
 _2026-12-23_
