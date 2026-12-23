@@ -2,6 +2,16 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.118
+
+_2026-12-23_
+
+**Feature**
+
+- Analysis surfaces keep their baked picture; reloads no longer recalculate
+- Re-bake Analysis in the tree menu updates an analysis from current holes
+- Surface Properties shows when an analysis was baked and if holes changed
+
 ## Release v1.1.39.117
 
 _2026-12-21_
