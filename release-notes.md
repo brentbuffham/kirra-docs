@@ -2,6 +2,15 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.136
+
+_2026-12-25_
+
+**Feature**
+
+- Create Labels can label points with their entity name
+- Single named points get their name as the label by default
+
 ## Release v1.1.39.135
 
 _2026-12-24_
