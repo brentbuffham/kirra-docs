@@ -2,6 +2,15 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.121
+
+_2026-12-24_
+
+**Feature**
+
+- SHOTPlus firing unit imports as a dummy hole with its lead tie
+- Blast Statistics lists surface connections per blast in a nested table
+
 ## Release v1.1.39.120
 
 _2026-12-24_
