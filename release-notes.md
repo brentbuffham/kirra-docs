@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.131
+
+_2026-12-24_
+
+**Feature**
+
+- Extend Line can extend or shorten by a length, or set an exact length
+
+## Release v1.1.39.130
+
+_2026-12-24_
+
+**Feature**
+
+- Legend section keys can never become markup
+
 ## Release v1.1.39.129
 
 _2026-12-24_
