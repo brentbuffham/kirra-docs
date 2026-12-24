@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.120
+
+_2026-12-24_
+
+**Bug Fix**
+
+- Shock tube times from SHOTPlus SPF files no longer count surface delay twice
+
 ## Release v1.1.39.119
 
 _2026-12-23_
