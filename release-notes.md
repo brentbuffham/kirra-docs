@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.129
+
+_2026-12-24_
+
+**Feature**
+
+- Create label writes a polygon's, line's or point's name as text
+
+## Release v1.1.39.128
+
+_2026-12-24_
+
+**Bug Fix**
+
+- KAD point ID labels now follow the font size setting
+
 ## Release v1.1.39.127
 
 _2026-12-24_
