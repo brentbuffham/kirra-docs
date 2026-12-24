@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.125
+
+_2026-12-24_
+
+**Feature**
+
+- Deswik DUF polygons import under their own object name
+
+## Release v1.1.39.124
+
+_2026-12-24_
+
+**Feature**
+
+- Export summary escapes the CRS name; wider clipboard formula guard
+
 ## Release v1.1.39.123
 
 _2026-12-24_
