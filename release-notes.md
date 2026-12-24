@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.127
+
+_2026-12-24_
+
+**Bug Fix**
+
+- Developer panel shows only on the dev server
+
 ## Release v1.1.39.126
 
 _2026-12-24_
