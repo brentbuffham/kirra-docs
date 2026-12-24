@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.126
+
+_2026-12-24_
+
+**Bug Fix**
+
+- Importing a file no longer replaces drawings that share a name
+
 ## Release v1.1.39.125
 
 _2026-12-24_
