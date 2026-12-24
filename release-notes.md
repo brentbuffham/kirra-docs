@@ -2,6 +2,20 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.123
+
+_2026-12-24_
+
+History not available at the moment.
+
+## Release v1.1.39.122
+
+_2026-12-24_
+
+**Bug Fix**
+
+- Copied statistics can no longer paste names as spreadsheet formulas
+
 ## Release v1.1.39.121
 
 _2026-12-24_
