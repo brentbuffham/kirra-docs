@@ -2,6 +2,38 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.134
+
+_2026-12-24_
+
+**Bug Fix**
+
+- Measure tool shows a vertical line as 90 degrees, not flat
+
+## Release v1.1.39.133
+
+_2026-12-24_
+
+**Feature**
+
+- Unticked crossovers keep sharp outside corners and dog-ear inside corners
+
+**Bug Fix**
+
+- Offset preview now always matches the offset it creates
+- Offset ends and corners keep their own heights on ramps
+- Offset no longer leaves a spike at short corners
+- Nearly closed lines offset inward keep their whole body
+- Limit to Elevation now stops the offset at the limit
+
+## Release v1.1.39.132
+
+_2026-12-24_
+
+**Bug Fix**
+
+- Dialog labels wrap onto a second line instead of being cut off
+
 ## Release v1.1.39.131
 
 _2026-12-24_
