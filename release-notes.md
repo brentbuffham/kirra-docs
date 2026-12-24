@@ -2,6 +2,18 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.135
+
+_2026-12-24_
+
+**Feature**
+
+- Charge sentences now read spoken numbers, such as three hundred mil
+
+**Bug Fix**
+
+- A primer at the toe now sits half its booster above the bottom
+
 ## Release v1.1.39.134
 
 _2026-12-24_
