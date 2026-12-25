@@ -2,6 +2,12 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.144
+
+_2026-12-25_
+
+History not available at the moment.
+
 ## Release v1.1.39.143
 
 _2026-12-25_
