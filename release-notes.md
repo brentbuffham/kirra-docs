@@ -2,6 +2,46 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.141
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Serpentine blasts keep their numbering in Vulcan after inserting a hole
+
+## Release v1.1.39.140
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Blasts mixing numbered and lettered holes export to Vulcan as two blasts
+
+## Release v1.1.39.139
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Vulcan exports no longer give two holes the same row position
+
+## Release v1.1.39.138
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Vulcan archive imports keep Vulcan's rows instead of guessing them again
+
+## Release v1.1.39.137
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Blasts exported to Vulcan convert to blasts without crashing or memory errors
+
 ## Release v1.1.39.136
 
 _2026-12-25_
