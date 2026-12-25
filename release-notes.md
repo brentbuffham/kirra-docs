@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.143
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Apply Changes fits each charge to its hole's real length, avoiding false short-hole warnings
+
+## Release v1.1.39.142
+
+_2026-12-25_
+
+**Feature**
+
+- ARCH_D export: Kirra creates every hole's data; nothing imported is copied back
+
 ## Release v1.1.39.141
 
 _2026-12-25_
