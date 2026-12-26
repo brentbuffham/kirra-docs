@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.152
+
+_2026-12-26_
+
+**Bug Fix**
+
+- Undo then redo of a large new surface no longer loses its triangles
+
 ## Release v1.1.39.151
 
 _2026-12-26_
