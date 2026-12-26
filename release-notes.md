@@ -2,6 +2,28 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.147
+
+_2026-12-26_
+
+History not available at the moment.
+
+## Release v1.1.39.146
+
+_2026-12-26_
+
+**Bug Fix**
+
+- Charge rule and blast group formulas now refuse anything outside the formula language
+
+## Release v1.1.39.145
+
+_2026-12-25_
+
+**Bug Fix**
+
+- Reloading a blast resizes its existing charges to the new hole lengths
+
 ## Release v1.1.39.144
 
 _2026-12-25_
