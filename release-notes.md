@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.148
+
+_2026-12-26_
+
+**Bug Fix**
+
+- Print template cells now refuse anything outside the template formula language
+
 ## Release v1.1.39.147
 
 _2026-12-26_
