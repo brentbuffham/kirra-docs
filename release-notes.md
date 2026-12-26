@@ -2,6 +2,30 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.151
+
+_2026-12-26_
+
+**Bug Fix**
+
+- Saving a very large surface after a reload no longer empties it
+
+## Release v1.1.39.150
+
+_2026-12-26_
+
+**Bug Fix**
+
+- Surface Duplicate failure modal escapes the name and error text
+
+## Release v1.1.39.149
+
+_2026-12-26_
+
+**Bug Fix**
+
+- Duplicating a drawing with many points no longer fails
+
 ## Release v1.1.39.148
 
 _2026-12-26_
