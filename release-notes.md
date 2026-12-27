@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.157
+
+_2026-12-27_
+
+**Feature**
+
+- Insert Holes can set the colour and shape of the inserted holes
+
 ## Release v1.1.39.156
 
 _2026-12-27_
