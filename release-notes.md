@@ -2,6 +2,44 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.156
+
+_2026-12-27_
+
+**Feature**
+
+- Edit Mesh Insert Triangle snaps to drawn line and polygon segments
+
+**Bug Fix**
+
+- Insert Triangle prefers mesh vertices, then drawings, then hole collar, grade, toe
+
+## Release v1.1.39.155
+
+_2026-12-27_
+
+**Feature**
+
+- Edit Mesh Insert Triangle snaps to hole collars, grades and toes
+
+## Release v1.1.39.154
+
+_2026-12-27_
+
+**Bug Fix**
+
+- While editing a mesh, Delete removes only the selected triangles, never holes
+- Holes can no longer be selected by clicking while editing a mesh
+
+## Release v1.1.39.153
+
+_2026-12-27_
+
+**Bug Fix**
+
+- Edit Mesh selection stays under the outline after the Data Explorer opens or closes
+- Edit Mesh vertex selection no longer misses vertices after a quick click
+
 ## Release v1.1.39.152
 
 _2026-12-26_
