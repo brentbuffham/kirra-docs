@@ -2,6 +2,45 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.161
+
+_2026-12-28_
+
+History not available at the moment.
+
+## Release v1.1.39.160
+
+_2026-12-28_
+
+**Bug Fix**
+
+- Vulcan ISIS salvage is bounded: no absurd claimed sizes, no unreadable files, no zero-filled tail
+
+## Release v1.1.39.159
+
+_2026-12-28_
+
+**Feature**
+
+- Damaged Vulcan databases now open and import whatever pages survive
+
+**Bug Fix**
+
+- Objects next to damaged pages are skipped instead of joined together
+
+## Release v1.1.39.158
+
+_2026-12-28_
+
+**Feature**
+
+- Vulcan database import has a Recover tab for deleted and cut-off layers
+- Older saved copies of a Vulcan layer import under their save time
+
+**Bug Fix**
+
+- Half-written Vulcan objects are skipped on import, with a warning
+
 ## Release v1.1.39.157
 
 _2026-12-27_
