@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.162
+
+_2026-12-28_
+
+**Feature**
+
+- Edit Multiple Polygons sets fill colour and opacity for every selected polygon
+
 ## Release v1.1.39.161
 
 _2026-12-28_
