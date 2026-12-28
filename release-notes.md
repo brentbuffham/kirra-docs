@@ -2,6 +2,30 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.166
+
+_2026-12-28_
+
+**Bug Fix**
+
+- Ask Kirra gold red-56: the booster sits wholly inside the product
+
+## Release v1.1.39.165
+
+_2026-12-28_
+
+**Bug Fix**
+
+- Rounded charge formulas no longer come out one step short or long
+
+## Release v1.1.39.164
+
+_2026-12-28_
+
+**Bug Fix**
+
+- Heavily quoted CSV files no longer slow the import to a crawl
+
 ## Release v1.1.39.163
 
 _2026-12-28_
