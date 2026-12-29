@@ -2,6 +2,14 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.167
+
+_2026-12-28_
+
+**Bug Fix**
+
+- Kirra Field progress bar catches up with the tablet and server
+
 ## Release v1.1.39.166
 
 _2026-12-28_
