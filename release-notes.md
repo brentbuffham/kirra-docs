@@ -2,6 +2,47 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.172
+
+_2026-12-29_
+
+History not available at the moment.
+
+## Release v1.1.39.171
+
+_2026-12-29_
+
+History not available at the moment.
+
+## Release v1.1.39.170
+
+_2026-12-29_
+
+**Bug Fix**
+
+- Ask Kirra can ask how long an inert deck is
+
+## Release v1.1.39.169
+
+_2026-12-29_
+
+**Feature**
+
+- Ask Kirra knows more explosive names, such as water gel, matrix and HANFO
+
+**Bug Fix**
+
+- Charging sentences read centimetres, so 30 cm is 0.3 m
+- A metre and a half now reads as 1.5 m in charging sentences
+
+## Release v1.1.39.168
+
+_2026-12-29_
+
+**Feature**
+
+- Ask Kirra asks which detonator or booster when more than one is loaded
+
 ## Release v1.1.39.167
 
 _2026-12-28_
