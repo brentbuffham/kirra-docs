@@ -2,6 +2,22 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.174
+
+_2026-12-29_
+
+**Bug Fix**
+
+- Ask Kirra no longer shows answers with stem and primer distances swapped
+
+## Release v1.1.39.173
+
+_2026-12-29_
+
+**Bug Fix**
+
+- Ask Kirra gold: a presplit air collar is air, not stemming
+
 ## Release v1.1.39.172
 
 _2026-12-29_
