@@ -2,6 +2,41 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.185
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Vulcan holes with a library symbol import in automatic colour
+
+## Release v1.1.39.184
+
+_2026-12-30_
+
+**Feature**
+
+- Vulcan imports keep hole colours, collar symbols and label positions
+- Vulcan filled and patterned polygons import as solid and see-through fills
+
+## Release v1.1.39.183
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Vulcan holes that stop above target keep their target level on import
+- Closed Vulcan polygons import as polygons, not open lines
+- Vulcan design databases import with the right colours, accents and symbols
+
+## Release v1.1.39.182
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Import and error messages show text from a file safely as plain text
+
 ## Release v1.1.39.181
 
 _2026-12-30_
