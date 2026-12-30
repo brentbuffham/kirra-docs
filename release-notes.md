@@ -2,6 +2,23 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.178
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Vulcan import messages show names from the file as plain text
+
+## Release v1.1.39.177
+
+_2026-12-30_
+
+**Feature**
+
+- Vulcan archives in current and extended colours formats both import
+- Old-format Vulcan archives import, with a warning about lost blast data
+
 ## Release v1.1.39.176
 
 _2026-12-30_
