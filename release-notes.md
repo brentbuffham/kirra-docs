@@ -2,6 +2,23 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.176
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Misspelt millimetres in charging sentences are no longer read as metres
+
+## Release v1.1.39.175
+
+_2026-12-30_
+
+**Feature**
+
+- Blair vibration runs ask the browser to keep the computer awake
+- Blair vibration runs recover by themselves when a calculation thread fails
+
 ## Release v1.1.39.174
 
 _2026-12-29_
