@@ -2,6 +2,33 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.181
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Vulcan design database import keeps the row and position of every hole
+- Numbered rows exported to Vulcan show the same row number as in Kirra
+
+## Release v1.1.39.180
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Vulcan export keeps accents and other alphabets in blast names
+- Blasts with long similar names stay separate in a Vulcan export
+
+## Release v1.1.39.179
+
+_2026-12-30_
+
+**Bug Fix**
+
+- Vulcan export gives presplit and other named rows a proper row number
+- Vulcan now shows the correct Echelon ID on exported holes
+
 ## Release v1.1.39.178
 
 _2026-12-30_
