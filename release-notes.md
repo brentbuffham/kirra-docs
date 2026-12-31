@@ -2,6 +2,27 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.188
+
+_2026-12-31_
+
+**Feature**
+
+- Vulcan archive export includes text and polygon fills
+- Vulcan archive export keeps square, circle and cross hole symbols
+
+**Bug Fix**
+
+- Vulcan archive drawings use colours that are the same at every site
+
+## Release v1.1.39.187
+
+_2026-12-31_
+
+**Bug Fix**
+
+- Vulcan design database import reads more colours correctly
+
 ## Release v1.1.39.186
 
 _2026-12-31_
