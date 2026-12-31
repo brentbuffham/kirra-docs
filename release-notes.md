@@ -2,6 +2,15 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.186
+
+_2026-12-31_
+
+**Bug Fix**
+
+- Names from imported files show safely as plain text in lists, legends and windows
+- Built-in print footer shows the Kirra version correctly
+
 ## Release v1.1.39.185
 
 _2026-12-30_
