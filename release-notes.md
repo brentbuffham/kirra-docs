@@ -2,6 +2,100 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.198
+
+_2026-12-31_
+
+**Bug Fix**
+
+- Ask Kirra no longer measures a primer depth from the wrong end
+
+## Release v1.1.39.197
+
+_2026-12-31_
+
+**Feature**
+
+- Canvas tooltips are one line high and fade after 8 seconds
+
+**Bug Fix**
+
+- A short message no longer wipes a newer one early
+
+## Release v1.1.39.196
+
+_2026-12-31_
+
+**Feature**
+
+- Tool help on the canvas is two short lines, in 2D and 3D
+- Canvas tooltips share one style in light and dark mode
+
+**Bug Fix**
+
+- Tool help returns after a snap and goes when the tool is off
+- Ruler and pattern tools ignore clicks once switched off
+
+## Release v1.1.39.195
+
+_2026-12-31_
+
+**Feature**
+
+- Ask Kirra reads many more charge sentences right, with two new models
+
+## Release v1.1.39.194
+
+_2026-12-31_
+
+**Bug Fix**
+
+- Edit Mesh shows open loops in pink and the selected loop in yellow
+
+## Release v1.1.39.193
+
+_2026-12-31_
+
+**Feature**
+
+- Open edges, shape select and auto-repair are much faster on large surfaces
+
+**Bug Fix**
+
+- Edit Mesh finds and patches open loops on very large surfaces
+- Edit Mesh no longer freezes when clicking points on large surfaces
+
+## Release v1.1.39.192
+
+_2026-12-31_
+
+**Feature**
+
+- Data Explorer shows which graphics card is in use and its estimated 3D memory
+- A warning appears when 3D runs on slow built-in graphics
+
+## Release v1.1.39.191
+
+_2026-12-31_
+
+**Feature**
+
+- Editing one triangle of a very large surface is now about ten times faster
+
+## Release v1.1.39.190
+
+_2026-12-31_
+
+**Feature**
+
+- Changing a surface's colours in 3D is much faster on large surfaces
+
+## Release v1.1.39.189
+
+_2026-12-31_
+
+History not available at the moment.
+
 ## Release v1.1.39.188
 
 _2026-12-31_
