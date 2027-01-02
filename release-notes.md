@@ -2,6 +2,62 @@
 
 Generated from the Kirra source history. Newest first.
 
+## Release v1.1.39.204
+
+_2027-01-02_
+
+**Feature**
+
+- Move, dip and turn the blast analysis plane live in Interact
+- Blast analysis colours follow the Section Plane as it moves
+- Heavy Blair and Minchinton can be explored with Interact
+
+## Release v1.1.39.203
+
+_2027-01-02_
+
+**Feature**
+
+- Blast analysis plane can be vertical or set to any dip and direction
+- Blast analysis can be drawn on the Section Plane
+
+## Release v1.1.39.202
+
+_2027-01-02_
+
+**Bug Fix**
+
+- Blair & Minchinton results keep their colours after a reload
+
+## Release v1.1.39.201
+
+_2027-01-02_
+
+**Feature**
+
+- Ask Kirra reads more charge sentences right, with four models voting
+
+## Release v1.1.39.200
+
+_2027-01-02_
+
+**Bug Fix**
+
+- Progress window warning is readable in dark mode
+
+## Release v1.1.39.199
+
+_2027-01-02_
+
+**Feature**
+
+- Blair & Minchinton analysis runs much faster on large blasts
+
+**Bug Fix**
+
+- Blair & Minchinton PPV no longer reads low away from the hole
+- Blair & Minchinton PPV uses the real mass of decoupled charges
+
 ## Release v1.1.39.198
 
 _2026-12-31_
